@@ -36,7 +36,7 @@ SessionLocal = sessionmaker(
     autocommit=False
 )
 
-# Base class from models
+# Base class for models
 Base = declarative_base()
 
 #Provide database session

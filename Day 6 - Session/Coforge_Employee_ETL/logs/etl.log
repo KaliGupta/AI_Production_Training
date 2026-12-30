@@ -1,0 +1,1352 @@
+2026-12-15 12:35:16,601 - INFO - Data extraction started
+2026-12-15 12:35:16,610 - INFO - Employees extracted: 50
+2026-12-15 12:35:16,610 - INFO - Department extracted: 50
+2026-12-15 12:35:16,611 - INFO - Salary extracted: 50
+2026-12-15 12:39:08,827 - INFO - Data extraction started
+2026-12-15 12:39:08,837 - INFO - Employees extracted: 50
+2026-12-15 12:39:08,838 - INFO - Department extracted: 50
+2026-12-15 12:39:08,838 - INFO - Salary extracted: 50
+2026-12-15 12:40:46,423 - INFO - Data extraction started
+2026-12-15 12:40:46,429 - INFO - Employees extracted: 50
+2026-12-15 12:40:46,430 - INFO - Department extracted: 50
+2026-12-15 12:40:46,430 - INFO - Salary extracted: 50
+2026-12-15 12:40:46,447 - INFO - Exploring dataset: employees.csv
+2026-12-15 12:46:22,645 - INFO - Data extraction started
+2026-12-15 12:46:22,654 - INFO - Employees extracted: 50
+2026-12-15 12:46:22,654 - INFO - Department extracted: 50
+2026-12-15 12:46:22,654 - INFO - Salary extracted: 50
+2026-12-15 12:48:14,904 - INFO - Data extraction started
+2026-12-15 12:48:14,910 - INFO - Employees extracted: 50
+2026-12-15 12:48:14,910 - INFO - Department extracted: 50
+2026-12-15 12:48:14,910 - INFO - Salary extracted: 50
+2026-12-15 12:48:14,924 - INFO - Exploring dataset: employees
+2026-12-15 12:49:29,663 - INFO - Data extraction started
+2026-12-15 12:49:29,670 - INFO - Employees extracted: 50
+2026-12-15 12:49:29,670 - INFO - Department extracted: 50
+2026-12-15 12:49:29,671 - INFO - Salary extracted: 50
+2026-12-15 12:49:29,684 - INFO - Exploring dataset: employees.csv
+2026-12-15 12:50:02,508 - INFO - Data extraction started
+2026-12-15 12:50:02,516 - INFO - Employees extracted: 50
+2026-12-15 12:50:02,516 - INFO - Department extracted: 50
+2026-12-15 12:50:02,516 - INFO - Salary extracted: 50
+2026-12-15 12:50:02,533 - INFO - Exploring dataset: employees.csv
+2026-12-15 12:51:38,111 - INFO - Data extraction started
+2026-12-15 12:51:38,117 - INFO - Employees extracted: 50
+2026-12-15 12:51:38,118 - INFO - Department extracted: 50
+2026-12-15 12:51:38,118 - INFO - Salary extracted: 50
+2026-12-15 12:52:00,392 - INFO - Data extraction started
+2026-12-15 12:52:00,416 - INFO - Employees extracted: 50
+2026-12-15 12:52:00,418 - INFO - Department extracted: 50
+2026-12-15 12:52:00,418 - INFO - Salary extracted: 50
+2026-12-15 12:52:30,309 - INFO - Data extraction started
+2026-12-15 12:52:30,314 - INFO - Employees extracted: 50
+2026-12-15 12:52:30,314 - INFO - Department extracted: 50
+2026-12-15 12:52:30,314 - INFO - Salary extracted: 50
+2026-12-15 12:52:30,315 - INFO - Exploring dataset: employees.csv
+2026-12-15 12:52:38,698 - INFO - Data extraction started
+2026-12-15 12:52:38,704 - INFO - Employees extracted: 50
+2026-12-15 12:52:38,704 - INFO - Department extracted: 50
+2026-12-15 12:52:38,705 - INFO - Salary extracted: 50
+2026-12-15 13:03:27,049 - INFO - Data extraction started
+2026-12-15 13:03:27,058 - INFO - Employees extracted: 50
+2026-12-15 13:03:27,059 - INFO - Department extracted: 50
+2026-12-15 13:03:27,059 - INFO - Salary extracted: 50
+2026-12-15 13:03:27,059 - INFO - Exploring dataset: Employees
+2026-12-15 13:03:50,197 - INFO - Data extraction started
+2026-12-15 13:03:50,205 - INFO - Employees extracted: 50
+2026-12-15 13:03:50,205 - INFO - Department extracted: 50
+2026-12-15 13:03:50,205 - INFO - Salary extracted: 50
+2026-12-15 13:03:50,206 - INFO - Exploring dataset: Employees
+2026-12-15 13:04:05,596 - INFO - Data extraction started
+2026-12-15 13:04:05,602 - INFO - Employees extracted: 50
+2026-12-15 13:04:05,603 - INFO - Department extracted: 50
+2026-12-15 13:04:05,603 - INFO - Salary extracted: 50
+2026-12-15 13:04:05,604 - INFO - Exploring dataset: Employees
+2026-12-15 13:05:12,329 - INFO - Data extraction started
+2026-12-15 13:05:12,343 - INFO - Employees extracted: 50
+2026-12-15 13:05:12,343 - INFO - Department extracted: 50
+2026-12-15 13:05:12,344 - INFO - Salary extracted: 50
+2026-12-15 13:05:12,344 - INFO - Exploring dataset: Employees
+2026-12-15 13:06:31,321 - INFO - Data extraction started
+2026-12-15 13:06:31,328 - INFO - Employees extracted: 50
+2026-12-15 13:06:31,329 - INFO - Department extracted: 50
+2026-12-15 13:06:31,329 - INFO - Salary extracted: 50
+2026-12-15 13:06:31,330 - INFO - Exploring dataset: Employees
+2026-12-15 13:06:31,366 - INFO - Exploration Completed
+2026-12-16 14:55:18,724 - INFO - Data extraction started
+2026-12-16 14:55:18,741 - INFO - Employees extracted: 50
+2026-12-16 14:55:18,742 - INFO - Department extracted: 50
+2026-12-16 14:55:18,742 - INFO - Salary extracted: 50
+2026-12-16 14:55:18,742 - INFO - Exploring dataset: Employees
+2026-12-16 14:55:18,805 - INFO - Exploration Completed
+2026-12-16 14:55:18,805 - INFO - Exploring dataset: Department
+2026-12-16 14:55:18,848 - INFO - Exploration Completed
+2026-12-16 14:55:18,849 - INFO - Exploring dataset: Salary
+2026-12-16 14:55:18,896 - INFO - Exploration Completed
+2026-12-16 14:57:42,561 - INFO - Data extraction started
+2026-12-16 14:57:42,568 - INFO - Employees extracted: 50
+2026-12-16 14:57:42,569 - INFO - Department extracted: 50
+2026-12-16 14:57:42,569 - INFO - Salary extracted: 50
+2026-12-16 14:57:42,569 - INFO - Exploring dataset: Employees
+2026-12-16 14:57:42,608 - INFO - Exploration Completed
+2026-12-16 14:57:42,608 - INFO - Exploring dataset: Department
+2026-12-16 14:57:42,651 - INFO - Exploration Completed
+2026-12-16 14:57:42,653 - INFO - Exploring dataset: Salary
+2026-12-16 14:57:42,766 - INFO - Exploration Completed
+2026-12-16 14:57:42,767 - INFO - Cleaning employee dataset
+2026-12-16 14:59:13,871 - INFO - Data extraction started
+2026-12-16 14:59:13,876 - INFO - Employees extracted: 50
+2026-12-16 14:59:13,877 - INFO - Department extracted: 50
+2026-12-16 14:59:13,877 - INFO - Salary extracted: 50
+2026-12-16 14:59:13,877 - INFO - Exploring dataset: Employees
+2026-12-16 14:59:13,929 - INFO - Exploration Completed
+2026-12-16 14:59:13,930 - INFO - Exploring dataset: Department
+2026-12-16 14:59:14,125 - INFO - Exploration Completed
+2026-12-16 14:59:14,126 - INFO - Exploring dataset: Salary
+2026-12-16 14:59:14,195 - INFO - Exploration Completed
+2026-12-16 14:59:14,195 - INFO - Cleaning employee dataset
+2026-12-16 15:00:50,171 - INFO - Data extraction started
+2026-12-16 15:00:50,181 - INFO - Employees extracted: 50
+2026-12-16 15:00:50,182 - INFO - Department extracted: 50
+2026-12-16 15:00:50,185 - INFO - Salary extracted: 50
+2026-12-16 15:00:50,186 - INFO - Exploring dataset: Employees
+2026-12-16 15:00:50,289 - INFO - Exploration Completed
+2026-12-16 15:00:50,289 - INFO - Exploring dataset: Department
+2026-12-16 15:00:50,322 - INFO - Exploration Completed
+2026-12-16 15:00:50,323 - INFO - Exploring dataset: Salary
+2026-12-16 15:00:50,362 - INFO - Exploration Completed
+2026-12-16 15:00:50,362 - INFO - Cleaning employee dataset
+2026-12-16 15:01:41,601 - INFO - Data extraction started
+2026-12-16 15:01:41,613 - INFO - Employees extracted: 50
+2026-12-16 15:01:41,613 - INFO - Department extracted: 50
+2026-12-16 15:01:41,613 - INFO - Salary extracted: 50
+2026-12-16 15:01:41,614 - INFO - Exploring dataset: Employees
+2026-12-16 15:01:41,671 - INFO - Exploration Completed
+2026-12-16 15:01:41,671 - INFO - Exploring dataset: Department
+2026-12-16 15:01:41,707 - INFO - Exploration Completed
+2026-12-16 15:01:41,707 - INFO - Exploring dataset: Salary
+2026-12-16 15:01:41,741 - INFO - Exploration Completed
+2026-12-16 15:01:41,741 - INFO - Cleaning employee dataset
+2026-12-16 15:02:03,791 - INFO - Data extraction started
+2026-12-16 15:02:03,808 - INFO - Employees extracted: 50
+2026-12-16 15:02:03,818 - INFO - Department extracted: 50
+2026-12-16 15:02:03,823 - INFO - Salary extracted: 50
+2026-12-16 15:02:03,828 - INFO - Exploring dataset: Employees
+2026-12-16 15:02:03,878 - INFO - Exploration Completed
+2026-12-16 15:02:03,878 - INFO - Exploring dataset: Department
+2026-12-16 15:02:03,929 - INFO - Exploration Completed
+2026-12-16 15:02:03,929 - INFO - Exploring dataset: Salary
+2026-12-16 15:02:03,986 - INFO - Exploration Completed
+2026-12-16 15:02:03,986 - INFO - Cleaning employee dataset
+2026-12-16 15:06:10,349 - INFO - Data extraction started
+2026-12-16 15:06:10,358 - INFO - Employees extracted: 50
+2026-12-16 15:06:10,358 - INFO - Department extracted: 50
+2026-12-16 15:06:10,358 - INFO - Salary extracted: 50
+2026-12-16 15:06:10,358 - INFO - Exploring dataset: Employees
+2026-12-16 15:06:10,396 - INFO - Exploration Completed
+2026-12-16 15:06:10,397 - INFO - Exploring dataset: Department
+2026-12-16 15:06:10,425 - INFO - Exploration Completed
+2026-12-16 15:06:10,425 - INFO - Exploring dataset: Salary
+2026-12-16 15:06:10,456 - INFO - Exploration Completed
+2026-12-16 15:06:10,456 - INFO - Cleaning employee dataset
+2026-12-16 15:09:04,904 - INFO - Data extraction started
+2026-12-16 15:09:04,912 - INFO - Employees extracted: 50
+2026-12-16 15:09:04,912 - INFO - Department extracted: 50
+2026-12-16 15:09:04,912 - INFO - Salary extracted: 50
+2026-12-16 15:09:04,913 - INFO - Exploring dataset: Employees
+2026-12-16 15:09:05,076 - INFO - Exploration Completed
+2026-12-16 15:09:05,077 - INFO - Exploring dataset: Department
+2026-12-16 15:09:05,111 - INFO - Exploration Completed
+2026-12-16 15:09:05,111 - INFO - Exploring dataset: Salary
+2026-12-16 15:09:05,144 - INFO - Exploration Completed
+2026-12-16 15:09:05,144 - INFO - Cleaning employee dataset
+2026-12-16 15:09:05,159 - INFO - Cleaning employee dataset
+2026-12-16 15:09:25,619 - INFO - Data extraction started
+2026-12-16 15:09:25,628 - INFO - Employees extracted: 50
+2026-12-16 15:09:25,628 - INFO - Department extracted: 50
+2026-12-16 15:09:25,629 - INFO - Salary extracted: 50
+2026-12-16 15:09:25,629 - INFO - Exploring dataset: Employees
+2026-12-16 15:09:25,678 - INFO - Exploration Completed
+2026-12-16 15:09:25,679 - INFO - Exploring dataset: Department
+2026-12-16 15:09:25,722 - INFO - Exploration Completed
+2026-12-16 15:09:25,722 - INFO - Exploring dataset: Salary
+2026-12-16 15:09:25,761 - INFO - Exploration Completed
+2026-12-16 15:09:25,762 - INFO - Cleaning employee dataset
+2026-12-16 15:09:25,779 - INFO - Cleaning department dataset
+2026-12-16 15:16:33,795 - INFO - Data extraction started
+2026-12-16 15:16:33,804 - INFO - Employees extracted: 50
+2026-12-16 15:16:33,805 - INFO - Department extracted: 50
+2026-12-16 15:16:33,805 - INFO - Salary extracted: 50
+2026-12-16 15:16:33,805 - INFO - Exploring dataset: Employees
+2026-12-16 15:16:33,863 - INFO - Exploration Completed
+2026-12-16 15:16:33,865 - INFO - Exploring dataset: Department
+2026-12-16 15:16:33,971 - INFO - Exploration Completed
+2026-12-16 15:16:33,972 - INFO - Exploring dataset: Salary
+2026-12-16 15:16:34,014 - INFO - Exploration Completed
+2026-12-16 15:16:34,014 - INFO - Cleaning employee dataset
+2026-12-16 15:16:34,028 - INFO - Cleaning department dataset
+2026-12-16 15:17:56,877 - INFO - Data extraction started
+2026-12-16 15:17:56,884 - INFO - Employees extracted: 50
+2026-12-16 15:17:56,885 - INFO - Department extracted: 50
+2026-12-16 15:17:56,885 - INFO - Salary extracted: 50
+2026-12-16 15:17:56,886 - INFO - Exploring dataset: Employees
+2026-12-16 15:17:56,927 - INFO - Exploration Completed
+2026-12-16 15:17:56,928 - INFO - Exploring dataset: Department
+2026-12-16 15:17:56,962 - INFO - Exploration Completed
+2026-12-16 15:17:56,963 - INFO - Exploring dataset: Salary
+2026-12-16 15:17:56,994 - INFO - Exploration Completed
+2026-12-16 15:17:56,995 - INFO - Cleaning employee dataset
+2026-12-16 15:17:57,026 - INFO - Cleaning department dataset
+2026-12-16 15:17:57,081 - INFO - Cleaning salary dataset
+2026-12-16 15:18:38,008 - INFO - Data extraction started
+2026-12-16 15:18:38,017 - INFO - Employees extracted: 50
+2026-12-16 15:18:38,017 - INFO - Department extracted: 50
+2026-12-16 15:18:38,017 - INFO - Salary extracted: 50
+2026-12-16 15:18:38,018 - INFO - Exploring dataset: Employees
+2026-12-16 15:18:38,061 - INFO - Exploration Completed
+2026-12-16 15:18:38,062 - INFO - Exploring dataset: Department
+2026-12-16 15:18:38,092 - INFO - Exploration Completed
+2026-12-16 15:18:38,093 - INFO - Exploring dataset: Salary
+2026-12-16 15:18:38,169 - INFO - Exploration Completed
+2026-12-16 15:18:38,170 - INFO - Cleaning employee dataset
+2026-12-16 15:18:38,185 - INFO - Cleaning department dataset
+2026-12-16 15:18:38,200 - INFO - Cleaning salary dataset
+2026-12-16 15:19:48,141 - INFO - Data extraction started
+2026-12-16 15:19:48,150 - INFO - Employees extracted: 50
+2026-12-16 15:19:48,150 - INFO - Department extracted: 50
+2026-12-16 15:19:48,152 - INFO - Salary extracted: 50
+2026-12-16 15:19:48,152 - INFO - Exploring dataset: Employees
+2026-12-16 15:19:48,311 - INFO - Exploration Completed
+2026-12-16 15:19:48,316 - INFO - Exploring dataset: Department
+2026-12-16 15:19:48,557 - INFO - Exploration Completed
+2026-12-16 15:19:48,562 - INFO - Exploring dataset: Salary
+2026-12-16 15:19:48,786 - INFO - Exploration Completed
+2026-12-16 15:19:48,786 - INFO - Cleaning employee dataset
+2026-12-16 15:19:48,814 - INFO - Cleaning department dataset
+2026-12-16 15:19:48,821 - INFO - Cleaning salary dataset
+2026-12-16 15:31:57,378 - INFO - Data extraction started
+2026-12-16 15:31:57,389 - INFO - Employees extracted: 50
+2026-12-16 15:31:57,390 - INFO - Department extracted: 50
+2026-12-16 15:31:57,390 - INFO - Salary extracted: 50
+2026-12-16 15:31:57,390 - INFO - Exploring dataset: Employees
+2026-12-16 15:31:57,810 - INFO - Exploration Completed
+2026-12-16 15:31:57,811 - INFO - Exploring dataset: Department
+2026-12-16 15:31:58,052 - INFO - Exploration Completed
+2026-12-16 15:31:58,054 - INFO - Exploring dataset: Salary
+2026-12-16 15:31:58,143 - INFO - Exploration Completed
+2026-12-16 15:31:58,143 - INFO - Cleaning employee dataset
+2026-12-16 15:31:58,170 - INFO - Cleaning department dataset
+2026-12-16 15:31:58,190 - INFO - Cleaning salary dataset
+2026-12-16 15:32:18,520 - INFO - Data extraction started
+2026-12-16 15:32:18,530 - INFO - Employees extracted: 50
+2026-12-16 15:32:18,530 - INFO - Department extracted: 50
+2026-12-16 15:32:18,530 - INFO - Salary extracted: 50
+2026-12-16 15:32:18,530 - INFO - Exploring dataset: Employees
+2026-12-16 15:32:18,581 - INFO - Exploration Completed
+2026-12-16 15:32:18,582 - INFO - Exploring dataset: Department
+2026-12-16 15:32:18,622 - INFO - Exploration Completed
+2026-12-16 15:32:18,623 - INFO - Exploring dataset: Salary
+2026-12-16 15:32:18,656 - INFO - Exploration Completed
+2026-12-16 15:32:18,657 - INFO - Cleaning employee dataset
+2026-12-16 15:32:18,676 - INFO - Cleaning department dataset
+2026-12-16 15:32:18,686 - INFO - Cleaning salary dataset
+2026-12-16 15:36:45,424 - INFO - Data extraction started
+2026-12-16 15:36:45,433 - INFO - Employees extracted: 50
+2026-12-16 15:36:45,433 - INFO - Department extracted: 50
+2026-12-16 15:36:45,433 - INFO - Salary extracted: 50
+2026-12-16 15:36:45,434 - INFO - Exploring dataset: Employees
+2026-12-16 15:36:45,472 - INFO - Exploration Completed
+2026-12-16 15:36:45,473 - INFO - Exploring dataset: Department
+2026-12-16 15:36:45,506 - INFO - Exploration Completed
+2026-12-16 15:36:45,506 - INFO - Exploring dataset: Salary
+2026-12-16 15:36:45,549 - INFO - Exploration Completed
+2026-12-16 15:36:45,549 - INFO - Cleaning employee dataset
+2026-12-16 15:36:45,562 - INFO - Cleaning department dataset
+2026-12-16 15:36:45,569 - INFO - Cleaning salary dataset
+2026-12-16 15:36:45,585 - INFO - Validating departments
+2026-12-16 15:50:59,420 - INFO - Data extraction started
+2026-12-16 15:50:59,427 - INFO - Employees extracted: 50
+2026-12-16 15:50:59,427 - INFO - Department extracted: 50
+2026-12-16 15:50:59,428 - INFO - Salary extracted: 50
+2026-12-16 15:50:59,428 - INFO - Exploring dataset: Employees
+2026-12-16 15:50:59,494 - INFO - Exploration Completed
+2026-12-16 15:50:59,495 - INFO - Exploring dataset: Department
+2026-12-16 15:50:59,717 - INFO - Exploration Completed
+2026-12-16 15:50:59,717 - INFO - Exploring dataset: Salary
+2026-12-16 15:50:59,748 - INFO - Exploration Completed
+2026-12-16 15:50:59,749 - INFO - Cleaning employee dataset
+2026-12-16 15:50:59,763 - INFO - Cleaning department dataset
+2026-12-16 15:50:59,774 - INFO - Cleaning salary dataset
+2026-12-16 15:50:59,792 - INFO - Validating departments
+2026-12-16 15:51:40,776 - INFO - Data extraction started
+2026-12-16 15:51:40,783 - INFO - Employees extracted: 50
+2026-12-16 15:51:40,784 - INFO - Department extracted: 50
+2026-12-16 15:51:40,784 - INFO - Salary extracted: 50
+2026-12-16 15:51:40,784 - INFO - Exploring dataset: Employees
+2026-12-16 15:51:40,831 - INFO - Exploration Completed
+2026-12-16 15:51:40,834 - INFO - Exploring dataset: Department
+2026-12-16 15:51:40,867 - INFO - Exploration Completed
+2026-12-16 15:51:40,868 - INFO - Exploring dataset: Salary
+2026-12-16 15:51:40,908 - INFO - Exploration Completed
+2026-12-16 15:51:40,909 - INFO - Cleaning employee dataset
+2026-12-16 15:51:40,922 - INFO - Cleaning department dataset
+2026-12-16 15:51:40,934 - INFO - Cleaning salary dataset
+2026-12-16 15:51:40,946 - INFO - Validating departments
+2026-12-16 15:56:37,229 - INFO - Data extraction started
+2026-12-16 15:56:37,237 - INFO - Employees extracted: 50
+2026-12-16 15:56:37,238 - INFO - Department extracted: 50
+2026-12-16 15:56:37,238 - INFO - Salary extracted: 50
+2026-12-16 15:56:37,238 - INFO - Exploring dataset: Employees
+2026-12-16 15:56:37,357 - INFO - Exploration Completed
+2026-12-16 15:56:37,368 - INFO - Exploring dataset: Department
+2026-12-16 15:56:37,585 - INFO - Exploration Completed
+2026-12-16 15:56:37,585 - INFO - Exploring dataset: Salary
+2026-12-16 15:56:37,750 - INFO - Exploration Completed
+2026-12-16 15:56:37,751 - INFO - Cleaning employee dataset
+2026-12-16 15:56:37,773 - INFO - Cleaning department dataset
+2026-12-16 15:56:37,783 - INFO - Cleaning salary dataset
+2026-12-16 15:56:37,799 - INFO - Validating departments
+2026-12-16 15:57:27,781 - INFO - Data extraction started
+2026-12-16 15:57:27,790 - INFO - Employees extracted: 50
+2026-12-16 15:57:27,790 - INFO - Department extracted: 50
+2026-12-16 15:57:27,792 - INFO - Salary extracted: 50
+2026-12-16 15:57:27,793 - INFO - Exploring dataset: Employees
+2026-12-16 15:57:27,900 - INFO - Exploration Completed
+2026-12-16 15:57:27,901 - INFO - Exploring dataset: Department
+2026-12-16 15:57:27,955 - INFO - Exploration Completed
+2026-12-16 15:57:27,955 - INFO - Exploring dataset: Salary
+2026-12-16 15:57:27,994 - INFO - Exploration Completed
+2026-12-16 15:57:27,995 - INFO - Cleaning employee dataset
+2026-12-16 15:57:28,009 - INFO - Cleaning department dataset
+2026-12-16 15:57:28,018 - INFO - Cleaning salary dataset
+2026-12-16 15:57:28,092 - INFO - Validating departments
+2026-12-16 15:58:40,705 - INFO - Data extraction started
+2026-12-16 15:58:40,714 - INFO - Employees extracted: 50
+2026-12-16 15:58:40,714 - INFO - Department extracted: 50
+2026-12-16 15:58:40,715 - INFO - Salary extracted: 50
+2026-12-16 15:58:40,715 - INFO - Exploring dataset: Employees
+2026-12-16 15:58:40,760 - INFO - Exploration Completed
+2026-12-16 15:58:40,761 - INFO - Exploring dataset: Department
+2026-12-16 15:58:40,789 - INFO - Exploration Completed
+2026-12-16 15:58:40,789 - INFO - Exploring dataset: Salary
+2026-12-16 15:58:40,826 - INFO - Exploration Completed
+2026-12-16 15:58:40,826 - INFO - Cleaning employee dataset
+2026-12-16 15:58:40,843 - INFO - Cleaning department dataset
+2026-12-16 15:58:40,851 - INFO - Cleaning salary dataset
+2026-12-16 15:58:40,869 - INFO - Validating departments
+2026-12-16 16:01:37,910 - INFO - Data extraction started
+2026-12-16 16:01:37,919 - INFO - Employees extracted: 50
+2026-12-16 16:01:37,919 - INFO - Department extracted: 50
+2026-12-16 16:01:37,920 - INFO - Salary extracted: 50
+2026-12-16 16:01:37,920 - INFO - Exploring dataset: Employees
+2026-12-16 16:01:38,029 - INFO - Exploration Completed
+2026-12-16 16:01:38,030 - INFO - Exploring dataset: Department
+2026-12-16 16:01:38,083 - INFO - Exploration Completed
+2026-12-16 16:01:38,083 - INFO - Exploring dataset: Salary
+2026-12-16 16:01:38,165 - INFO - Exploration Completed
+2026-12-16 16:01:38,165 - INFO - Cleaning employee dataset
+2026-12-16 16:01:38,181 - INFO - Cleaning department dataset
+2026-12-16 16:01:38,192 - INFO - Cleaning salary dataset
+2026-12-16 16:01:38,211 - INFO - Validating departments
+2026-12-16 16:02:15,542 - INFO - Data extraction started
+2026-12-16 16:02:15,550 - INFO - Employees extracted: 50
+2026-12-16 16:02:15,551 - INFO - Department extracted: 50
+2026-12-16 16:02:15,551 - INFO - Salary extracted: 50
+2026-12-16 16:02:15,553 - INFO - Exploring dataset: Employees
+2026-12-16 16:02:15,673 - INFO - Exploration Completed
+2026-12-16 16:02:15,674 - INFO - Exploring dataset: Department
+2026-12-16 16:02:15,833 - INFO - Exploration Completed
+2026-12-16 16:02:15,833 - INFO - Exploring dataset: Salary
+2026-12-16 16:02:15,874 - INFO - Exploration Completed
+2026-12-16 16:02:15,874 - INFO - Cleaning employee dataset
+2026-12-16 16:02:15,894 - INFO - Cleaning department dataset
+2026-12-16 16:02:15,903 - INFO - Cleaning salary dataset
+2026-12-16 16:02:15,921 - INFO - Validating departments
+2026-12-16 16:02:58,408 - INFO - Data extraction started
+2026-12-16 16:02:58,415 - INFO - Employees extracted: 50
+2026-12-16 16:02:58,416 - INFO - Department extracted: 50
+2026-12-16 16:02:58,416 - INFO - Salary extracted: 50
+2026-12-16 16:02:58,418 - INFO - Exploring dataset: Employees
+2026-12-16 16:02:58,466 - INFO - Exploration Completed
+2026-12-16 16:02:58,466 - INFO - Exploring dataset: Department
+2026-12-16 16:02:58,581 - INFO - Exploration Completed
+2026-12-16 16:02:58,582 - INFO - Exploring dataset: Salary
+2026-12-16 16:02:58,645 - INFO - Exploration Completed
+2026-12-16 16:02:58,646 - INFO - Cleaning employee dataset
+2026-12-16 16:02:58,670 - INFO - Cleaning department dataset
+2026-12-16 16:02:58,679 - INFO - Cleaning salary dataset
+2026-12-16 16:02:58,698 - INFO - Validating departments
+2026-12-16 16:14:13,842 - INFO - Data extraction started
+2026-12-16 16:14:13,853 - INFO - Employees extracted: 50
+2026-12-16 16:14:13,853 - INFO - Department extracted: 50
+2026-12-16 16:14:13,854 - INFO - Salary extracted: 50
+2026-12-16 16:14:13,854 - INFO - Cleaning employee dataset
+2026-12-16 16:14:13,865 - INFO - Cleaning department dataset
+2026-12-16 16:14:13,873 - INFO - Cleaning salary dataset
+2026-12-16 16:14:13,890 - INFO - Validating departments
+2026-12-16 16:19:03,610 - INFO - Data extraction started
+2026-12-16 16:19:03,619 - INFO - Employees extracted: 50
+2026-12-16 16:19:03,619 - INFO - Department extracted: 50
+2026-12-16 16:19:03,620 - INFO - Salary extracted: 50
+2026-12-16 16:19:03,620 - INFO - Cleaning employee dataset
+2026-12-16 16:19:03,636 - INFO - Cleaning department dataset
+2026-12-16 16:19:03,639 - INFO - Cleaning salary dataset
+2026-12-16 16:19:03,663 - INFO - Validating departments
+2026-12-16 16:19:03,676 - INFO - validating employees
+2026-12-16 16:19:03,696 - INFO - Validating salaries
+2026-12-16 16:22:10,494 - INFO - Data extraction started
+2026-12-16 16:22:10,536 - INFO - Employees extracted: 50
+2026-12-16 16:22:10,536 - INFO - Department extracted: 50
+2026-12-16 16:22:10,537 - INFO - Salary extracted: 50
+2026-12-16 16:22:10,537 - INFO - Cleaning employee dataset
+2026-12-16 16:22:10,556 - INFO - Cleaning department dataset
+2026-12-16 16:22:10,559 - INFO - Cleaning salary dataset
+2026-12-16 16:22:10,580 - INFO - Validating departments
+2026-12-16 16:22:10,592 - INFO - validating employees
+2026-12-16 16:22:10,610 - INFO - Validating salaries
+2026-12-16 16:22:10,639 - INFO - Transforming salary dataset
+2026-12-16 16:40:23,697 - INFO - Data extraction started
+2026-12-16 16:40:23,704 - INFO - Employees extracted: 50
+2026-12-16 16:40:23,705 - INFO - Department extracted: 50
+2026-12-16 16:40:23,705 - INFO - Salary extracted: 50
+2026-12-16 16:40:23,705 - INFO - Cleaning employee dataset
+2026-12-16 16:40:23,722 - INFO - Cleaning department dataset
+2026-12-16 16:40:23,727 - INFO - Cleaning salary dataset
+2026-12-16 16:40:23,753 - INFO - Validating departments
+2026-12-16 16:40:23,776 - INFO - validating employees
+2026-12-16 16:40:23,791 - INFO - Validating salaries
+2026-12-16 16:40:23,845 - INFO - Transforming salary dataset
+2026-12-16 16:41:40,697 - INFO - Data extraction started
+2026-12-16 16:41:40,706 - INFO - Employees extracted: 50
+2026-12-16 16:41:40,707 - INFO - Department extracted: 50
+2026-12-16 16:41:40,707 - INFO - Salary extracted: 50
+2026-12-16 16:41:40,708 - INFO - Cleaning employee dataset
+2026-12-16 16:41:40,717 - INFO - Cleaning department dataset
+2026-12-16 16:41:40,723 - INFO - Cleaning salary dataset
+2026-12-16 16:41:40,749 - INFO - Validating departments
+2026-12-16 16:41:40,829 - INFO - validating employees
+2026-12-16 16:41:40,855 - INFO - Validating salaries
+2026-12-16 16:41:40,903 - INFO - Transforming salary dataset
+2026-12-16 16:42:15,299 - INFO - Data extraction started
+2026-12-16 16:42:15,309 - INFO - Employees extracted: 50
+2026-12-16 16:42:15,311 - INFO - Department extracted: 50
+2026-12-16 16:42:15,312 - INFO - Salary extracted: 50
+2026-12-16 16:42:15,312 - INFO - Cleaning employee dataset
+2026-12-16 16:42:15,329 - INFO - Cleaning department dataset
+2026-12-16 16:42:15,332 - INFO - Cleaning salary dataset
+2026-12-16 16:42:15,358 - INFO - Validating departments
+2026-12-16 16:42:15,378 - INFO - validating employees
+2026-12-16 16:42:15,399 - INFO - Validating salaries
+2026-12-16 16:42:15,439 - INFO - Transforming salary dataset
+2026-12-16 17:39:58,918 - INFO - Data extraction started
+2026-12-16 17:39:58,923 - INFO - Employees extracted: 50
+2026-12-16 17:39:58,924 - INFO - Department extracted: 50
+2026-12-16 17:39:58,924 - INFO - Salary extracted: 50
+2026-12-16 17:39:58,924 - INFO - Cleaning employee dataset
+2026-12-16 17:39:58,934 - INFO - Cleaning department dataset
+2026-12-16 17:39:58,937 - INFO - Cleaning salary dataset
+2026-12-16 17:39:58,959 - INFO - Validating departments
+2026-12-16 17:39:58,978 - INFO - validating employees
+2026-12-16 17:39:59,002 - INFO - Validating salaries
+2026-12-16 17:39:59,055 - INFO - Transforming salary dataset
+2026-12-17 09:20:45,612 - INFO - Data extraction started
+2026-12-17 09:20:45,631 - INFO - Employees extracted: 50
+2026-12-17 09:20:45,631 - INFO - Department extracted: 50
+2026-12-17 09:20:45,632 - INFO - Salary extracted: 50
+2026-12-17 09:20:45,632 - INFO - Cleaning employee dataset
+2026-12-17 09:20:45,655 - INFO - Cleaning department dataset
+2026-12-17 09:20:45,660 - INFO - Cleaning salary dataset
+2026-12-17 09:20:45,716 - INFO - Validating departments
+2026-12-17 09:20:45,744 - INFO - validating employees
+2026-12-17 09:20:45,769 - INFO - Validating salaries
+2026-12-17 09:21:56,124 - INFO - Data extraction started
+2026-12-17 09:21:56,132 - INFO - Employees extracted: 50
+2026-12-17 09:21:56,133 - INFO - Department extracted: 50
+2026-12-17 09:21:56,133 - INFO - Salary extracted: 50
+2026-12-17 09:21:56,134 - INFO - Cleaning employee dataset
+2026-12-17 09:21:56,150 - INFO - Cleaning department dataset
+2026-12-17 09:21:56,152 - INFO - Cleaning salary dataset
+2026-12-17 09:21:56,170 - INFO - Validating departments
+2026-12-17 09:21:56,194 - INFO - validating employees
+2026-12-17 09:21:56,214 - INFO - Validating salaries
+2026-12-17 09:31:08,993 - INFO - Data extraction started
+2026-12-17 09:31:09,003 - INFO - Employees extracted: 50
+2026-12-17 09:31:09,004 - INFO - Department extracted: 50
+2026-12-17 09:31:09,004 - INFO - Salary extracted: 50
+2026-12-17 09:31:09,005 - INFO - Cleaning employee dataset
+2026-12-17 09:31:09,022 - INFO - Cleaning department dataset
+2026-12-17 09:31:09,025 - INFO - Cleaning salary dataset
+2026-12-17 09:31:09,046 - INFO - Validating departments
+2026-12-17 09:31:28,298 - INFO - Data extraction started
+2026-12-17 09:31:28,307 - INFO - Employees extracted: 50
+2026-12-17 09:31:28,308 - INFO - Department extracted: 50
+2026-12-17 09:31:28,308 - INFO - Salary extracted: 50
+2026-12-17 09:31:28,308 - INFO - Cleaning employee dataset
+2026-12-17 09:31:28,322 - INFO - Cleaning department dataset
+2026-12-17 09:31:28,327 - INFO - Cleaning salary dataset
+2026-12-17 09:31:28,349 - INFO - Validating departments
+2026-12-17 09:31:28,369 - INFO - validating employees
+2026-12-17 09:31:28,386 - INFO - Validating salaries
+2026-12-17 09:31:28,420 - INFO - Transforming salary dataset
+2026-12-17 09:32:32,900 - INFO - Data extraction started
+2026-12-17 09:32:32,908 - INFO - Employees extracted: 50
+2026-12-17 09:32:32,908 - INFO - Department extracted: 50
+2026-12-17 09:32:32,908 - INFO - Salary extracted: 50
+2026-12-17 09:32:32,909 - INFO - Cleaning employee dataset
+2026-12-17 09:32:32,923 - INFO - Cleaning department dataset
+2026-12-17 09:32:32,928 - INFO - Cleaning salary dataset
+2026-12-17 09:32:32,951 - INFO - Validating departments
+2026-12-17 09:32:32,969 - INFO - validating employees
+2026-12-17 09:32:32,987 - INFO - Validating salaries
+2026-12-17 09:32:33,028 - INFO - Transforming salary dataset
+2026-12-17 09:32:33,043 - INFO - Merging all datasets
+2026-12-17 09:35:24,392 - INFO - Data extraction started
+2026-12-17 09:35:24,400 - INFO - Employees extracted: 50
+2026-12-17 09:35:24,401 - INFO - Department extracted: 50
+2026-12-17 09:35:24,401 - INFO - Salary extracted: 50
+2026-12-17 09:35:24,401 - INFO - Cleaning employee dataset
+2026-12-17 09:35:24,415 - INFO - Cleaning department dataset
+2026-12-17 09:35:24,420 - INFO - Cleaning salary dataset
+2026-12-17 09:35:24,443 - INFO - Validating departments
+2026-12-17 09:35:24,468 - INFO - validating employees
+2026-12-17 09:35:24,479 - INFO - Validating salaries
+2026-12-17 09:35:24,509 - INFO - Transforming salary dataset
+2026-12-17 09:35:24,521 - INFO - Merging all datasets
+2026-12-17 09:36:50,733 - INFO - Data extraction started
+2026-12-17 09:36:50,740 - INFO - Employees extracted: 50
+2026-12-17 09:36:50,740 - INFO - Department extracted: 50
+2026-12-17 09:36:50,740 - INFO - Salary extracted: 50
+2026-12-17 09:36:50,741 - INFO - Cleaning employee dataset
+2026-12-17 09:36:50,756 - INFO - Cleaning department dataset
+2026-12-17 09:36:50,761 - INFO - Cleaning salary dataset
+2026-12-17 09:36:50,780 - INFO - Validating departments
+2026-12-17 09:36:50,802 - INFO - validating employees
+2026-12-17 09:36:50,820 - INFO - Validating salaries
+2026-12-17 09:36:50,854 - INFO - Transforming salary dataset
+2026-12-17 09:36:50,869 - INFO - Merging all datasets
+2026-12-17 09:42:08,933 - INFO - Data extraction started
+2026-12-17 09:42:08,939 - INFO - Employees extracted: 50
+2026-12-17 09:42:08,940 - INFO - Department extracted: 50
+2026-12-17 09:42:08,940 - INFO - Salary extracted: 50
+2026-12-17 09:42:08,941 - INFO - Cleaning employee dataset
+2026-12-17 09:42:08,950 - INFO - Cleaning department dataset
+2026-12-17 09:42:08,953 - INFO - Cleaning salary dataset
+2026-12-17 09:42:08,973 - INFO - Validating departments
+2026-12-17 09:42:08,995 - INFO - validating employees
+2026-12-17 09:42:09,007 - INFO - Validating salaries
+2026-12-17 09:42:09,033 - INFO - Transforming salary dataset
+2026-12-17 09:42:09,042 - INFO - Merging all datasets
+2026-12-17 11:59:26,208 - INFO - Data extraction started
+2026-12-17 11:59:26,220 - INFO - Employees extracted: 50
+2026-12-17 11:59:26,221 - INFO - Department extracted: 50
+2026-12-17 11:59:26,221 - INFO - Salary extracted: 50
+2026-12-17 11:59:26,221 - INFO - Cleaning employee dataset
+2026-12-17 11:59:26,236 - INFO - Cleaning department dataset
+2026-12-17 11:59:26,245 - INFO - Cleaning salary dataset
+2026-12-17 11:59:26,353 - INFO - Validating departments
+2026-12-17 11:59:26,370 - INFO - validating employees
+2026-12-17 11:59:26,386 - INFO - Validating salaries
+2026-12-17 11:59:26,422 - INFO - Transforming salary dataset
+2026-12-17 11:59:26,445 - INFO - Merging all datasets
+2026-12-17 11:59:26,459 - INFO - Loading data into MySQL
+2026-12-17 12:01:30,482 - INFO - Data extraction started
+2026-12-17 12:01:30,489 - INFO - Employees extracted: 50
+2026-12-17 12:01:30,489 - INFO - Department extracted: 50
+2026-12-17 12:01:30,489 - INFO - Salary extracted: 50
+2026-12-17 12:01:30,490 - INFO - Cleaning employee dataset
+2026-12-17 12:01:30,497 - INFO - Cleaning department dataset
+2026-12-17 12:01:30,501 - INFO - Cleaning salary dataset
+2026-12-17 12:01:30,518 - INFO - Validating departments
+2026-12-17 12:01:30,531 - INFO - validating employees
+2026-12-17 12:01:30,543 - INFO - Validating salaries
+2026-12-17 12:01:30,565 - INFO - Transforming salary dataset
+2026-12-17 12:01:30,575 - INFO - Merging all datasets
+2026-12-17 12:01:30,581 - INFO - Loading data into MySQL
+2026-12-17 12:03:40,940 - INFO - Data extraction started
+2026-12-17 12:03:40,946 - INFO - Employees extracted: 50
+2026-12-17 12:03:40,946 - INFO - Department extracted: 50
+2026-12-17 12:03:40,946 - INFO - Salary extracted: 50
+2026-12-17 12:03:40,947 - INFO - Cleaning employee dataset
+2026-12-17 12:03:40,957 - INFO - Cleaning department dataset
+2026-12-17 12:03:40,960 - INFO - Cleaning salary dataset
+2026-12-17 12:03:40,974 - INFO - Validating departments
+2026-12-17 12:03:40,989 - INFO - validating employees
+2026-12-17 12:03:41,001 - INFO - Validating salaries
+2026-12-17 12:03:41,025 - INFO - Transforming salary dataset
+2026-12-17 12:03:41,037 - INFO - Merging all datasets
+2026-12-17 12:03:41,045 - INFO - Loading data into MySQL
+2026-12-17 12:04:53,424 - INFO - Data extraction started
+2026-12-17 12:04:53,435 - INFO - Employees extracted: 50
+2026-12-17 12:04:53,444 - INFO - Department extracted: 50
+2026-12-17 12:04:53,447 - INFO - Salary extracted: 50
+2026-12-17 12:04:53,449 - INFO - Cleaning employee dataset
+2026-12-17 12:04:53,465 - INFO - Cleaning department dataset
+2026-12-17 12:04:53,479 - INFO - Cleaning salary dataset
+2026-12-17 12:04:53,584 - INFO - Validating departments
+2026-12-17 12:04:53,598 - INFO - validating employees
+2026-12-17 12:04:53,612 - INFO - Validating salaries
+2026-12-17 12:04:53,789 - INFO - Transforming salary dataset
+2026-12-17 12:04:53,798 - INFO - Merging all datasets
+2026-12-17 12:04:53,805 - INFO - Loading data into MySQL
+2026-12-17 12:05:34,208 - INFO - Data extraction started
+2026-12-17 12:05:34,215 - INFO - Employees extracted: 50
+2026-12-17 12:05:34,215 - INFO - Department extracted: 50
+2026-12-17 12:05:34,215 - INFO - Salary extracted: 50
+2026-12-17 12:05:34,216 - INFO - Cleaning employee dataset
+2026-12-17 12:05:34,227 - INFO - Cleaning department dataset
+2026-12-17 12:05:34,231 - INFO - Cleaning salary dataset
+2026-12-17 12:05:34,258 - INFO - Validating departments
+2026-12-17 12:05:34,270 - INFO - validating employees
+2026-12-17 12:05:34,286 - INFO - Validating salaries
+2026-12-17 12:05:34,320 - INFO - Transforming salary dataset
+2026-12-17 12:05:34,331 - INFO - Merging all datasets
+2026-12-17 12:05:34,344 - INFO - Loading data into MySQL
+2026-12-17 12:16:05,315 - INFO - Data extraction started
+2026-12-17 12:16:05,324 - INFO - Employees extracted: 50
+2026-12-17 12:16:05,332 - INFO - Department extracted: 50
+2026-12-17 12:16:05,333 - INFO - Salary extracted: 50
+2026-12-17 12:16:05,333 - INFO - Cleaning employee dataset
+2026-12-17 12:16:05,349 - INFO - Cleaning department dataset
+2026-12-17 12:16:05,354 - INFO - Cleaning salary dataset
+2026-12-17 12:16:05,381 - INFO - Validating departments
+2026-12-17 12:16:05,399 - INFO - validating employees
+2026-12-17 12:16:05,412 - INFO - Validating salaries
+2026-12-17 12:16:05,441 - INFO - Transforming salary dataset
+2026-12-17 12:16:05,453 - INFO - Merging all datasets
+2026-12-17 12:16:05,462 - INFO - Loading data into MySQL
+2026-12-17 12:16:52,047 - INFO - Data extraction started
+2026-12-17 12:16:52,052 - INFO - Employees extracted: 50
+2026-12-17 12:16:52,052 - INFO - Department extracted: 50
+2026-12-17 12:16:52,052 - INFO - Salary extracted: 50
+2026-12-17 12:16:52,052 - INFO - Cleaning employee dataset
+2026-12-17 12:16:52,062 - INFO - Cleaning department dataset
+2026-12-17 12:16:52,065 - INFO - Cleaning salary dataset
+2026-12-17 12:16:52,084 - INFO - Validating departments
+2026-12-17 12:16:52,091 - INFO - validating employees
+2026-12-17 12:16:52,101 - INFO - Validating salaries
+2026-12-17 12:16:52,119 - INFO - Transforming salary dataset
+2026-12-17 12:16:52,125 - INFO - Merging all datasets
+2026-12-17 12:16:52,133 - INFO - Loading data into MySQL
+2026-12-17 12:23:18,498 - INFO - Data extraction started
+2026-12-17 12:23:18,507 - INFO - Employees extracted: 50
+2026-12-17 12:23:18,507 - INFO - Department extracted: 50
+2026-12-17 12:23:18,508 - INFO - Salary extracted: 50
+2026-12-17 12:23:18,508 - INFO - Cleaning employee dataset
+2026-12-17 12:23:18,521 - INFO - Cleaning department dataset
+2026-12-17 12:23:18,524 - INFO - Cleaning salary dataset
+2026-12-17 12:23:18,617 - INFO - Validating departments
+2026-12-17 12:23:18,637 - INFO - validating employees
+2026-12-17 12:23:18,651 - INFO - Validating salaries
+2026-12-17 12:23:18,679 - INFO - Transforming salary dataset
+2026-12-17 12:23:18,693 - INFO - Merging all datasets
+2026-12-17 12:23:18,705 - INFO - Loading data into MySQL
+2026-12-17 12:25:47,196 - INFO - Data extraction started
+2026-12-17 12:25:47,204 - INFO - Employees extracted: 50
+2026-12-17 12:25:47,204 - INFO - Department extracted: 50
+2026-12-17 12:25:47,205 - INFO - Salary extracted: 50
+2026-12-17 12:25:47,205 - INFO - Cleaning employee dataset
+2026-12-17 12:25:47,218 - INFO - Cleaning department dataset
+2026-12-17 12:25:47,222 - INFO - Cleaning salary dataset
+2026-12-17 12:25:47,241 - INFO - Validating departments
+2026-12-17 12:25:47,253 - INFO - validating employees
+2026-12-17 12:25:47,272 - INFO - Validating salaries
+2026-12-17 12:25:47,307 - INFO - Transforming salary dataset
+2026-12-17 12:25:47,318 - INFO - Merging all datasets
+2026-12-17 12:25:47,329 - INFO - Loading data into MySQL
+2026-12-17 12:32:12,257 - INFO - Data extraction started
+2026-12-17 12:32:12,263 - INFO - Employees extracted: 50
+2026-12-17 12:32:12,264 - INFO - Department extracted: 50
+2026-12-17 12:32:12,264 - INFO - Salary extracted: 50
+2026-12-17 12:32:12,264 - INFO - Cleaning employee dataset
+2026-12-17 12:32:12,278 - INFO - Cleaning department dataset
+2026-12-17 12:32:12,282 - INFO - Cleaning salary dataset
+2026-12-17 12:32:12,303 - INFO - Validating departments
+2026-12-17 12:32:12,320 - INFO - validating employees
+2026-12-17 12:32:12,340 - INFO - Validating salaries
+2026-12-17 12:32:12,374 - INFO - Transforming salary dataset
+2026-12-17 12:32:12,383 - INFO - Merging all datasets
+2026-12-17 12:32:12,392 - INFO - Loading data into MySQL
+2026-12-17 12:35:32,309 - INFO - Data extraction started
+2026-12-17 12:35:32,320 - INFO - Employees extracted: 50
+2026-12-17 12:35:32,321 - INFO - Department extracted: 50
+2026-12-17 12:35:32,321 - INFO - Salary extracted: 50
+2026-12-17 12:35:32,321 - INFO - Cleaning employee dataset
+2026-12-17 12:35:32,333 - INFO - Cleaning department dataset
+2026-12-17 12:35:32,339 - INFO - Cleaning salary dataset
+2026-12-17 12:35:32,362 - INFO - Validating departments
+2026-12-17 12:35:32,380 - INFO - validating employees
+2026-12-17 12:35:32,401 - INFO - Validating salaries
+2026-12-17 12:35:32,429 - INFO - Transforming salary dataset
+2026-12-17 12:35:32,436 - INFO - Merging all datasets
+2026-12-17 12:35:32,444 - INFO - Loading data into MySQL
+2026-12-17 12:36:03,197 - INFO - Data extraction started
+2026-12-17 12:36:03,204 - INFO - Employees extracted: 50
+2026-12-17 12:36:03,204 - INFO - Department extracted: 50
+2026-12-17 12:36:03,204 - INFO - Salary extracted: 50
+2026-12-17 12:36:03,204 - INFO - Cleaning employee dataset
+2026-12-17 12:36:03,214 - INFO - Cleaning department dataset
+2026-12-17 12:36:03,218 - INFO - Cleaning salary dataset
+2026-12-17 12:36:03,240 - INFO - Validating departments
+2026-12-17 12:36:03,251 - INFO - validating employees
+2026-12-17 12:36:03,267 - INFO - Validating salaries
+2026-12-17 12:36:03,295 - INFO - Transforming salary dataset
+2026-12-17 12:36:03,346 - INFO - Merging all datasets
+2026-12-17 12:36:03,364 - INFO - Loading data into MySQL
+2026-12-17 12:37:46,173 - INFO - Data extraction started
+2026-12-17 12:37:46,180 - INFO - Employees extracted: 50
+2026-12-17 12:37:46,181 - INFO - Department extracted: 50
+2026-12-17 12:37:46,181 - INFO - Salary extracted: 50
+2026-12-17 12:37:46,181 - INFO - Cleaning employee dataset
+2026-12-17 12:37:46,193 - INFO - Cleaning department dataset
+2026-12-17 12:37:46,196 - INFO - Cleaning salary dataset
+2026-12-17 12:37:46,221 - INFO - Validating departments
+2026-12-17 12:37:46,233 - INFO - validating employees
+2026-12-17 12:37:46,246 - INFO - Validating salaries
+2026-12-17 12:37:46,282 - INFO - Transforming salary dataset
+2026-12-17 12:37:46,319 - INFO - Merging all datasets
+2026-12-17 12:37:46,336 - INFO - Loading data into MySQL
+2026-12-17 12:38:14,307 - INFO - Data extraction started
+2026-12-17 12:38:14,315 - INFO - Employees extracted: 50
+2026-12-17 12:38:14,316 - INFO - Department extracted: 50
+2026-12-17 12:38:14,316 - INFO - Salary extracted: 50
+2026-12-17 12:38:14,316 - INFO - Cleaning employee dataset
+2026-12-17 12:38:14,325 - INFO - Cleaning department dataset
+2026-12-17 12:38:14,328 - INFO - Cleaning salary dataset
+2026-12-17 12:38:14,351 - INFO - Validating departments
+2026-12-17 12:38:14,365 - INFO - validating employees
+2026-12-17 12:38:14,379 - INFO - Validating salaries
+2026-12-17 12:38:14,405 - INFO - Transforming salary dataset
+2026-12-17 12:38:14,413 - INFO - Merging all datasets
+2026-12-17 12:38:14,423 - INFO - Loading data into MySQL
+2026-12-17 12:40:32,019 - INFO - Data extraction started
+2026-12-17 12:40:32,028 - INFO - Employees extracted: 50
+2026-12-17 12:40:32,029 - INFO - Department extracted: 50
+2026-12-17 12:40:32,029 - INFO - Salary extracted: 50
+2026-12-17 12:40:32,029 - INFO - Cleaning employee dataset
+2026-12-17 12:40:32,039 - INFO - Cleaning department dataset
+2026-12-17 12:40:32,047 - INFO - Cleaning salary dataset
+2026-12-17 12:40:32,066 - INFO - Validating departments
+2026-12-17 12:40:32,074 - INFO - validating employees
+2026-12-17 12:40:32,091 - INFO - Validating salaries
+2026-12-17 12:40:32,119 - INFO - Transforming salary dataset
+2026-12-17 12:40:32,127 - INFO - Merging all datasets
+2026-12-17 12:40:32,136 - INFO - Loading data into MySQL
+2026-12-17 12:44:50,338 - INFO - Data extraction started
+2026-12-17 12:44:50,345 - INFO - Employees extracted: 50
+2026-12-17 12:44:50,346 - INFO - Department extracted: 50
+2026-12-17 12:44:50,346 - INFO - Salary extracted: 50
+2026-12-17 12:44:50,346 - INFO - Cleaning employee dataset
+2026-12-17 12:44:50,357 - INFO - Cleaning department dataset
+2026-12-17 12:44:50,361 - INFO - Cleaning salary dataset
+2026-12-17 12:44:50,385 - INFO - Validating departments
+2026-12-17 12:44:50,399 - INFO - validating employees
+2026-12-17 12:44:50,415 - INFO - Validating salaries
+2026-12-17 12:44:50,451 - INFO - Transforming salary dataset
+2026-12-17 12:44:50,461 - INFO - Merging all datasets
+2026-12-17 12:44:50,471 - INFO - Loading data into MySQL
+2026-12-17 12:44:50,577 - INFO - Database loading Completed
+2026-12-17 14:46:59,463 - INFO - Data extraction started
+2026-12-17 14:46:59,469 - INFO - Employees extracted: 50
+2026-12-17 14:46:59,470 - INFO - Department extracted: 50
+2026-12-17 14:46:59,470 - INFO - Salary extracted: 50
+2026-12-17 14:46:59,470 - INFO - Cleaning employee dataset
+2026-12-17 14:46:59,480 - INFO - Cleaning department dataset
+2026-12-17 14:46:59,483 - INFO - Cleaning salary dataset
+2026-12-17 14:46:59,511 - INFO - Validating departments
+2026-12-17 14:46:59,524 - INFO - validating employees
+2026-12-17 14:46:59,538 - INFO - Validating salaries
+2026-12-17 14:46:59,571 - INFO - Transforming salary dataset
+2026-12-17 14:46:59,580 - INFO - Merging all datasets
+2026-12-17 14:46:59,589 - INFO - Loading data into MySQL
+2026-12-17 14:48:37,933 - INFO - Data extraction started
+2026-12-17 14:48:37,939 - INFO - Employees extracted: 50
+2026-12-17 14:48:37,940 - INFO - Department extracted: 50
+2026-12-17 14:48:37,940 - INFO - Salary extracted: 50
+2026-12-17 14:48:37,940 - INFO - Cleaning employee dataset
+2026-12-17 14:48:37,952 - INFO - Cleaning department dataset
+2026-12-17 14:48:37,956 - INFO - Cleaning salary dataset
+2026-12-17 14:48:37,977 - INFO - Validating departments
+2026-12-17 14:48:37,987 - INFO - validating employees
+2026-12-17 14:48:38,001 - INFO - Validating salaries
+2026-12-17 14:48:38,033 - INFO - Transforming salary dataset
+2026-12-17 14:48:38,043 - INFO - Merging all datasets
+2026-12-17 14:48:38,054 - INFO - Loading data into MySQL
+2026-12-17 14:50:11,303 - INFO - Data extraction started
+2026-12-17 14:50:11,309 - INFO - Employees extracted: 50
+2026-12-17 14:50:11,310 - INFO - Department extracted: 50
+2026-12-17 14:50:11,310 - INFO - Salary extracted: 50
+2026-12-17 14:50:11,310 - INFO - Cleaning employee dataset
+2026-12-17 14:50:11,319 - INFO - Cleaning department dataset
+2026-12-17 14:50:11,323 - INFO - Cleaning salary dataset
+2026-12-17 14:50:11,348 - INFO - Validating departments
+2026-12-17 14:50:11,363 - INFO - validating employees
+2026-12-17 14:50:11,380 - INFO - Validating salaries
+2026-12-17 14:50:11,414 - INFO - Transforming salary dataset
+2026-12-17 14:50:11,431 - INFO - Merging all datasets
+2026-12-17 14:50:11,447 - INFO - Loading data into MySQL
+2026-12-17 14:50:49,761 - INFO - Data extraction started
+2026-12-17 14:50:49,771 - INFO - Employees extracted: 50
+2026-12-17 14:50:49,772 - INFO - Department extracted: 50
+2026-12-17 14:50:49,772 - INFO - Salary extracted: 50
+2026-12-17 14:50:49,772 - INFO - Cleaning employee dataset
+2026-12-17 14:50:49,786 - INFO - Cleaning department dataset
+2026-12-17 14:50:49,792 - INFO - Cleaning salary dataset
+2026-12-17 14:50:49,827 - INFO - Validating departments
+2026-12-17 14:50:49,883 - INFO - validating employees
+2026-12-17 14:50:49,928 - INFO - Validating salaries
+2026-12-17 14:50:49,954 - INFO - Transforming salary dataset
+2026-12-17 14:50:49,965 - INFO - Merging all datasets
+2026-12-17 14:50:49,978 - INFO - Loading data into MySQL
+2026-12-17 14:51:45,706 - INFO - Data extraction started
+2026-12-17 14:51:45,714 - INFO - Employees extracted: 50
+2026-12-17 14:51:45,715 - INFO - Department extracted: 50
+2026-12-17 14:51:45,715 - INFO - Salary extracted: 50
+2026-12-17 14:51:45,715 - INFO - Cleaning employee dataset
+2026-12-17 14:51:45,729 - INFO - Cleaning department dataset
+2026-12-17 14:51:45,739 - INFO - Cleaning salary dataset
+2026-12-17 14:51:45,767 - INFO - Validating departments
+2026-12-17 14:51:45,780 - INFO - validating employees
+2026-12-17 14:51:45,792 - INFO - Validating salaries
+2026-12-17 14:51:45,832 - INFO - Transforming salary dataset
+2026-12-17 14:51:45,847 - INFO - Merging all datasets
+2026-12-17 14:51:45,865 - INFO - Loading data into MySQL
+2026-12-17 14:51:58,665 - INFO - Data extraction started
+2026-12-17 14:51:58,671 - INFO - Employees extracted: 50
+2026-12-17 14:51:58,672 - INFO - Department extracted: 50
+2026-12-17 14:51:58,672 - INFO - Salary extracted: 50
+2026-12-17 14:51:58,673 - INFO - Cleaning employee dataset
+2026-12-17 14:51:58,687 - INFO - Cleaning department dataset
+2026-12-17 14:51:58,693 - INFO - Cleaning salary dataset
+2026-12-17 14:51:58,719 - INFO - Validating departments
+2026-12-17 14:51:58,736 - INFO - validating employees
+2026-12-17 14:51:58,748 - INFO - Validating salaries
+2026-12-17 14:51:58,851 - INFO - Transforming salary dataset
+2026-12-17 14:51:58,876 - INFO - Merging all datasets
+2026-12-17 14:51:58,884 - INFO - Generating analytical reports
+2026-12-17 14:52:43,861 - INFO - Data extraction started
+2026-12-17 14:52:43,870 - INFO - Employees extracted: 50
+2026-12-17 14:52:43,870 - INFO - Department extracted: 50
+2026-12-17 14:52:43,870 - INFO - Salary extracted: 50
+2026-12-17 14:52:43,870 - INFO - Cleaning employee dataset
+2026-12-17 14:52:43,885 - INFO - Cleaning department dataset
+2026-12-17 14:52:43,889 - INFO - Cleaning salary dataset
+2026-12-17 14:52:43,920 - INFO - Validating departments
+2026-12-17 14:52:43,934 - INFO - validating employees
+2026-12-17 14:52:43,947 - INFO - Validating salaries
+2026-12-17 14:52:43,976 - INFO - Transforming salary dataset
+2026-12-17 14:52:43,985 - INFO - Merging all datasets
+2026-12-17 14:52:43,994 - INFO - Generating analytical reports
+2026-12-17 14:54:05,813 - INFO - Data extraction started
+2026-12-17 14:54:05,821 - INFO - Employees extracted: 50
+2026-12-17 14:54:05,821 - INFO - Department extracted: 50
+2026-12-17 14:54:05,827 - INFO - Salary extracted: 50
+2026-12-17 14:54:05,828 - INFO - Cleaning employee dataset
+2026-12-17 14:54:05,837 - INFO - Cleaning department dataset
+2026-12-17 14:54:05,842 - INFO - Cleaning salary dataset
+2026-12-17 14:54:05,865 - INFO - Validating departments
+2026-12-17 14:54:05,877 - INFO - validating employees
+2026-12-17 14:54:05,890 - INFO - Validating salaries
+2026-12-17 14:54:05,921 - INFO - Transforming salary dataset
+2026-12-17 14:54:05,934 - INFO - Merging all datasets
+2026-12-17 14:54:05,949 - INFO - Generating analytical reports
+2026-12-17 14:56:31,970 - INFO - Data extraction started
+2026-12-17 14:56:31,976 - INFO - Employees extracted: 50
+2026-12-17 14:56:31,976 - INFO - Department extracted: 50
+2026-12-17 14:56:31,976 - INFO - Salary extracted: 50
+2026-12-17 14:56:31,977 - INFO - Cleaning employee dataset
+2026-12-17 14:56:31,987 - INFO - Cleaning department dataset
+2026-12-17 14:56:31,991 - INFO - Cleaning salary dataset
+2026-12-17 14:56:32,016 - INFO - Validating departments
+2026-12-17 14:56:32,030 - INFO - validating employees
+2026-12-17 14:56:32,042 - INFO - Validating salaries
+2026-12-17 14:56:32,081 - INFO - Transforming salary dataset
+2026-12-17 14:56:32,094 - INFO - Merging all datasets
+2026-12-17 14:56:32,105 - INFO - Generating analytical reports
+2026-12-17 14:57:26,257 - INFO - Data extraction started
+2026-12-17 14:57:26,265 - INFO - Employees extracted: 50
+2026-12-17 14:57:26,265 - INFO - Department extracted: 50
+2026-12-17 14:57:26,266 - INFO - Salary extracted: 50
+2026-12-17 14:57:26,266 - INFO - Cleaning employee dataset
+2026-12-17 14:57:26,277 - INFO - Cleaning department dataset
+2026-12-17 14:57:26,284 - INFO - Cleaning salary dataset
+2026-12-17 14:57:26,321 - INFO - Validating departments
+2026-12-17 14:57:26,339 - INFO - validating employees
+2026-12-17 14:57:26,366 - INFO - Validating salaries
+2026-12-17 14:57:26,408 - INFO - Transforming salary dataset
+2026-12-17 14:57:26,425 - INFO - Merging all datasets
+2026-12-17 14:57:26,440 - INFO - Generating analytical reports
+2026-12-17 15:00:07,407 - INFO - Data extraction started
+2026-12-17 15:00:07,415 - INFO - Employees extracted: 50
+2026-12-17 15:00:07,416 - INFO - Department extracted: 50
+2026-12-17 15:00:07,416 - INFO - Salary extracted: 50
+2026-12-17 15:00:07,416 - INFO - Cleaning employee dataset
+2026-12-17 15:00:07,430 - INFO - Cleaning department dataset
+2026-12-17 15:00:07,434 - INFO - Cleaning salary dataset
+2026-12-17 15:00:07,466 - INFO - Validating departments
+2026-12-17 15:00:07,483 - INFO - validating employees
+2026-12-17 15:00:07,506 - INFO - Validating salaries
+2026-12-17 15:00:07,548 - INFO - Transforming salary dataset
+2026-12-17 15:00:07,558 - INFO - Merging all datasets
+2026-12-17 15:00:07,570 - INFO - Generating analytical reports
+2026-12-17 15:00:27,811 - INFO - Data extraction started
+2026-12-17 15:00:27,817 - INFO - Employees extracted: 50
+2026-12-17 15:00:27,818 - INFO - Department extracted: 50
+2026-12-17 15:00:27,818 - INFO - Salary extracted: 50
+2026-12-17 15:00:27,818 - INFO - Cleaning employee dataset
+2026-12-17 15:00:27,830 - INFO - Cleaning department dataset
+2026-12-17 15:00:27,834 - INFO - Cleaning salary dataset
+2026-12-17 15:00:27,857 - INFO - Validating departments
+2026-12-17 15:00:27,869 - INFO - validating employees
+2026-12-17 15:00:27,886 - INFO - Validating salaries
+2026-12-17 15:00:27,920 - INFO - Transforming salary dataset
+2026-12-17 15:00:27,928 - INFO - Merging all datasets
+2026-12-17 15:00:27,937 - INFO - Generating analytical reports
+2026-12-17 15:00:41,100 - INFO - Data extraction started
+2026-12-17 15:00:41,107 - INFO - Employees extracted: 50
+2026-12-17 15:00:41,108 - INFO - Department extracted: 50
+2026-12-17 15:00:41,108 - INFO - Salary extracted: 50
+2026-12-17 15:00:41,108 - INFO - Cleaning employee dataset
+2026-12-17 15:00:41,122 - INFO - Cleaning department dataset
+2026-12-17 15:00:41,126 - INFO - Cleaning salary dataset
+2026-12-17 15:00:41,148 - INFO - Validating departments
+2026-12-17 15:00:41,157 - INFO - validating employees
+2026-12-17 15:00:41,175 - INFO - Validating salaries
+2026-12-17 15:00:41,204 - INFO - Transforming salary dataset
+2026-12-17 15:00:41,215 - INFO - Merging all datasets
+2026-12-17 15:00:41,227 - INFO - Generating analytical reports
+2026-12-17 15:13:29,740 - INFO - Data extraction started
+2026-12-17 15:13:29,747 - INFO - Employees extracted: 50
+2026-12-17 15:13:29,747 - INFO - Department extracted: 50
+2026-12-17 15:13:29,747 - INFO - Salary extracted: 50
+2026-12-17 15:13:29,747 - INFO - Cleaning employee dataset
+2026-12-17 15:13:29,758 - INFO - Cleaning department dataset
+2026-12-17 15:13:29,762 - INFO - Cleaning salary dataset
+2026-12-17 15:13:29,786 - INFO - Validating departments
+2026-12-17 15:13:29,800 - INFO - validating employees
+2026-12-17 15:13:29,817 - INFO - Validating salaries
+2026-12-17 15:13:29,854 - INFO - Transforming salary dataset
+2026-12-17 15:13:29,865 - INFO - Merging all datasets
+2026-12-17 15:13:29,877 - INFO - Generating analytical reports
+2026-12-17 15:14:07,293 - INFO - Data extraction started
+2026-12-17 15:14:07,300 - INFO - Employees extracted: 50
+2026-12-17 15:14:07,300 - INFO - Department extracted: 50
+2026-12-17 15:14:07,301 - INFO - Salary extracted: 50
+2026-12-17 15:14:07,301 - INFO - Cleaning employee dataset
+2026-12-17 15:14:07,311 - INFO - Cleaning department dataset
+2026-12-17 15:14:07,317 - INFO - Cleaning salary dataset
+2026-12-17 15:14:07,342 - INFO - Validating departments
+2026-12-17 15:14:07,354 - INFO - validating employees
+2026-12-17 15:14:07,379 - INFO - Validating salaries
+2026-12-17 15:14:07,427 - INFO - Transforming salary dataset
+2026-12-17 15:14:07,448 - INFO - Merging all datasets
+2026-12-17 15:14:07,470 - INFO - Generating analytical reports
+2026-12-17 15:15:07,634 - INFO - Data extraction started
+2026-12-17 15:15:07,641 - INFO - Employees extracted: 50
+2026-12-17 15:15:07,643 - INFO - Department extracted: 50
+2026-12-17 15:15:07,643 - INFO - Salary extracted: 50
+2026-12-17 15:15:07,643 - INFO - Cleaning employee dataset
+2026-12-17 15:15:07,654 - INFO - Cleaning department dataset
+2026-12-17 15:15:07,660 - INFO - Cleaning salary dataset
+2026-12-17 15:15:07,683 - INFO - Validating departments
+2026-12-17 15:15:07,695 - INFO - validating employees
+2026-12-17 15:15:07,711 - INFO - Validating salaries
+2026-12-17 15:15:07,737 - INFO - Transforming salary dataset
+2026-12-17 15:15:07,747 - INFO - Merging all datasets
+2026-12-17 15:15:07,759 - INFO - Generating analytical reports
+2026-12-17 15:23:12,493 - INFO - Data extraction started
+2026-12-17 15:23:12,501 - INFO - Employees extracted: 50
+2026-12-17 15:23:12,501 - INFO - Department extracted: 50
+2026-12-17 15:23:12,502 - INFO - Salary extracted: 50
+2026-12-17 15:23:12,502 - INFO - Cleaning employee dataset
+2026-12-17 15:23:12,514 - INFO - Cleaning department dataset
+2026-12-17 15:23:12,518 - INFO - Cleaning salary dataset
+2026-12-17 15:23:12,544 - INFO - Validating departments
+2026-12-17 15:23:12,556 - INFO - validating employees
+2026-12-17 15:23:12,578 - INFO - Validating salaries
+2026-12-17 15:23:12,603 - INFO - Transforming salary dataset
+2026-12-17 15:23:12,613 - INFO - Merging all datasets
+2026-12-17 15:23:12,625 - INFO - Generating analytical reports
+2026-12-17 15:23:48,007 - INFO - Data extraction started
+2026-12-17 15:23:48,019 - INFO - Employees extracted: 50
+2026-12-17 15:23:48,036 - INFO - Department extracted: 50
+2026-12-17 15:23:48,037 - INFO - Salary extracted: 50
+2026-12-17 15:23:48,041 - INFO - Cleaning employee dataset
+2026-12-17 15:23:48,056 - INFO - Cleaning department dataset
+2026-12-17 15:23:48,064 - INFO - Cleaning salary dataset
+2026-12-17 15:23:48,125 - INFO - Validating departments
+2026-12-17 15:23:48,140 - INFO - validating employees
+2026-12-17 15:23:48,165 - INFO - Validating salaries
+2026-12-17 15:23:48,211 - INFO - Transforming salary dataset
+2026-12-17 15:23:48,228 - INFO - Merging all datasets
+2026-12-17 15:23:48,248 - INFO - Generating analytical reports
+2026-12-17 15:24:46,399 - INFO - Data extraction started
+2026-12-17 15:24:46,406 - INFO - Employees extracted: 50
+2026-12-17 15:24:46,407 - INFO - Department extracted: 50
+2026-12-17 15:24:46,407 - INFO - Salary extracted: 50
+2026-12-17 15:24:46,407 - INFO - Cleaning employee dataset
+2026-12-17 15:24:46,419 - INFO - Cleaning department dataset
+2026-12-17 15:24:46,426 - INFO - Cleaning salary dataset
+2026-12-17 15:24:46,443 - INFO - Validating departments
+2026-12-17 15:24:46,453 - INFO - validating employees
+2026-12-17 15:24:46,469 - INFO - Validating salaries
+2026-12-17 15:24:46,505 - INFO - Transforming salary dataset
+2026-12-17 15:24:46,515 - INFO - Merging all datasets
+2026-12-17 15:24:46,524 - INFO - Generating analytical reports
+2026-12-17 15:25:17,495 - INFO - Data extraction started
+2026-12-17 15:25:17,503 - INFO - Employees extracted: 50
+2026-12-17 15:25:17,504 - INFO - Department extracted: 50
+2026-12-17 15:25:17,505 - INFO - Salary extracted: 50
+2026-12-17 15:25:17,505 - INFO - Cleaning employee dataset
+2026-12-17 15:25:17,517 - INFO - Cleaning department dataset
+2026-12-17 15:25:17,521 - INFO - Cleaning salary dataset
+2026-12-17 15:25:17,545 - INFO - Validating departments
+2026-12-17 15:25:17,557 - INFO - validating employees
+2026-12-17 15:25:17,570 - INFO - Validating salaries
+2026-12-17 15:25:17,593 - INFO - Transforming salary dataset
+2026-12-17 15:25:17,604 - INFO - Merging all datasets
+2026-12-17 15:25:17,615 - INFO - Generating analytical reports
+2026-12-17 15:25:36,999 - INFO - Data extraction started
+2026-12-17 15:25:37,008 - INFO - Employees extracted: 50
+2026-12-17 15:25:37,008 - INFO - Department extracted: 50
+2026-12-17 15:25:37,008 - INFO - Salary extracted: 50
+2026-12-17 15:25:37,009 - INFO - Cleaning employee dataset
+2026-12-17 15:25:37,022 - INFO - Cleaning department dataset
+2026-12-17 15:25:37,025 - INFO - Cleaning salary dataset
+2026-12-17 15:25:37,050 - INFO - Validating departments
+2026-12-17 15:25:37,070 - INFO - validating employees
+2026-12-17 15:25:37,088 - INFO - Validating salaries
+2026-12-17 15:25:37,120 - INFO - Transforming salary dataset
+2026-12-17 15:25:37,215 - INFO - Merging all datasets
+2026-12-17 15:25:37,243 - INFO - Generating analytical reports
+2026-12-17 15:27:04,857 - INFO - Data extraction started
+2026-12-17 15:27:04,865 - INFO - Employees extracted: 50
+2026-12-17 15:27:04,866 - INFO - Department extracted: 50
+2026-12-17 15:27:04,866 - INFO - Salary extracted: 50
+2026-12-17 15:27:04,867 - INFO - Cleaning employee dataset
+2026-12-17 15:27:04,879 - INFO - Cleaning department dataset
+2026-12-17 15:27:04,885 - INFO - Cleaning salary dataset
+2026-12-17 15:27:04,905 - INFO - Validating departments
+2026-12-17 15:27:04,916 - INFO - validating employees
+2026-12-17 15:27:04,934 - INFO - Validating salaries
+2026-12-17 15:27:04,971 - INFO - Transforming salary dataset
+2026-12-17 15:27:04,985 - INFO - Merging all datasets
+2026-12-17 15:27:04,995 - INFO - Generating analytical reports
+2026-12-17 15:39:05,992 - INFO - Data extraction started
+2026-12-17 15:39:06,000 - INFO - Employees extracted: 50
+2026-12-17 15:39:06,000 - INFO - Department extracted: 50
+2026-12-17 15:39:06,001 - INFO - Salary extracted: 50
+2026-12-17 15:39:06,001 - INFO - Cleaning employee dataset
+2026-12-17 15:39:06,011 - INFO - Cleaning department dataset
+2026-12-17 15:39:06,015 - INFO - Cleaning salary dataset
+2026-12-17 15:39:06,042 - INFO - Validating departments
+2026-12-17 15:39:06,052 - INFO - validating employees
+2026-12-17 15:39:06,067 - INFO - Validating salaries
+2026-12-17 15:39:06,091 - INFO - Transforming salary dataset
+2026-12-17 15:39:06,101 - INFO - Merging all datasets
+2026-12-17 15:39:06,114 - INFO - Loading data into MySQL
+2026-12-17 15:39:43,623 - INFO - Data extraction started
+2026-12-17 15:39:43,630 - INFO - Employees extracted: 50
+2026-12-17 15:39:43,630 - INFO - Department extracted: 50
+2026-12-17 15:39:43,630 - INFO - Salary extracted: 50
+2026-12-17 15:39:43,630 - INFO - Cleaning employee dataset
+2026-12-17 15:39:43,644 - INFO - Cleaning department dataset
+2026-12-17 15:39:43,648 - INFO - Cleaning salary dataset
+2026-12-17 15:39:43,670 - INFO - Validating departments
+2026-12-17 15:39:43,685 - INFO - validating employees
+2026-12-17 15:39:43,703 - INFO - Validating salaries
+2026-12-17 15:39:43,735 - INFO - Transforming salary dataset
+2026-12-17 15:39:43,747 - INFO - Merging all datasets
+2026-12-17 15:39:43,758 - INFO - Loading data into MySQL
+2026-12-17 15:42:41,972 - INFO - Data extraction started
+2026-12-17 15:42:41,978 - INFO - Employees extracted: 50
+2026-12-17 15:42:41,979 - INFO - Department extracted: 50
+2026-12-17 15:42:41,979 - INFO - Salary extracted: 50
+2026-12-17 15:42:41,979 - INFO - Cleaning employee dataset
+2026-12-17 15:42:41,991 - INFO - Cleaning department dataset
+2026-12-17 15:42:41,996 - INFO - Cleaning salary dataset
+2026-12-17 15:42:42,019 - INFO - Validating departments
+2026-12-17 15:42:42,031 - INFO - validating employees
+2026-12-17 15:42:42,045 - INFO - Validating salaries
+2026-12-17 15:42:42,075 - INFO - Transforming salary dataset
+2026-12-17 15:42:42,086 - INFO - Merging all datasets
+2026-12-17 15:42:42,118 - INFO - Loading data into MySQL
+2026-12-17 15:43:53,101 - INFO - Data extraction started
+2026-12-17 15:43:53,108 - INFO - Employees extracted: 50
+2026-12-17 15:43:53,109 - INFO - Department extracted: 50
+2026-12-17 15:43:53,109 - INFO - Salary extracted: 50
+2026-12-17 15:43:53,109 - INFO - Cleaning employee dataset
+2026-12-17 15:43:53,123 - INFO - Cleaning department dataset
+2026-12-17 15:43:53,126 - INFO - Cleaning salary dataset
+2026-12-17 15:43:53,143 - INFO - Validating departments
+2026-12-17 15:43:53,156 - INFO - validating employees
+2026-12-17 15:43:53,172 - INFO - Validating salaries
+2026-12-17 15:43:53,196 - INFO - Transforming salary dataset
+2026-12-17 15:43:53,208 - INFO - Merging all datasets
+2026-12-17 15:43:53,216 - INFO - Loading data into MySQL
+2026-12-17 15:43:53,339 - INFO - Database loading Completed
+2026-12-17 15:45:28,244 - INFO - Data extraction started
+2026-12-17 15:45:28,252 - INFO - Employees extracted: 50
+2026-12-17 15:45:28,252 - INFO - Department extracted: 50
+2026-12-17 15:45:28,253 - INFO - Salary extracted: 50
+2026-12-17 15:45:28,253 - INFO - Cleaning employee dataset
+2026-12-17 15:45:28,267 - INFO - Cleaning department dataset
+2026-12-17 15:45:28,272 - INFO - Cleaning salary dataset
+2026-12-17 15:45:28,297 - INFO - Validating departments
+2026-12-17 15:45:28,309 - INFO - validating employees
+2026-12-17 15:45:28,328 - INFO - Validating salaries
+2026-12-17 15:45:28,358 - INFO - Transforming salary dataset
+2026-12-17 15:45:28,374 - INFO - Merging all datasets
+2026-12-17 15:45:28,388 - INFO - Loading data into MySQL
+2026-12-17 15:45:54,611 - INFO - Data extraction started
+2026-12-17 15:45:54,617 - INFO - Employees extracted: 50
+2026-12-17 15:45:54,617 - INFO - Department extracted: 50
+2026-12-17 15:45:54,618 - INFO - Salary extracted: 50
+2026-12-17 15:45:54,618 - INFO - Cleaning employee dataset
+2026-12-17 15:45:54,630 - INFO - Cleaning department dataset
+2026-12-17 15:45:54,634 - INFO - Cleaning salary dataset
+2026-12-17 15:45:54,655 - INFO - Validating departments
+2026-12-17 15:45:54,667 - INFO - validating employees
+2026-12-17 15:45:54,683 - INFO - Validating salaries
+2026-12-17 15:45:54,716 - INFO - Transforming salary dataset
+2026-12-17 15:45:54,728 - INFO - Merging all datasets
+2026-12-17 15:45:54,739 - INFO - Generating analytical reports
+2026-12-17 15:47:06,698 - INFO - Data extraction started
+2026-12-17 15:47:06,705 - INFO - Employees extracted: 50
+2026-12-17 15:47:06,706 - INFO - Department extracted: 50
+2026-12-17 15:47:06,706 - INFO - Salary extracted: 50
+2026-12-17 15:47:06,706 - INFO - Cleaning employee dataset
+2026-12-17 15:47:06,717 - INFO - Cleaning department dataset
+2026-12-17 15:47:06,720 - INFO - Cleaning salary dataset
+2026-12-17 15:47:06,746 - INFO - Validating departments
+2026-12-17 15:47:06,758 - INFO - validating employees
+2026-12-17 15:47:06,773 - INFO - Validating salaries
+2026-12-17 15:47:06,799 - INFO - Transforming salary dataset
+2026-12-17 15:47:06,807 - INFO - Merging all datasets
+2026-12-17 15:47:06,817 - INFO - Generating analytical reports
+2026-12-17 16:27:22,606 - INFO - Data extraction started
+2026-12-17 16:27:22,613 - INFO - Employees extracted: 50
+2026-12-17 16:27:22,613 - INFO - Department extracted: 50
+2026-12-17 16:27:22,614 - INFO - Salary extracted: 50
+2026-12-17 16:27:22,614 - INFO - Cleaning employee dataset
+2026-12-17 16:27:22,624 - INFO - Cleaning department dataset
+2026-12-17 16:27:22,629 - INFO - Cleaning salary dataset
+2026-12-17 16:27:22,657 - INFO - Validating departments
+2026-12-17 16:27:22,669 - INFO - validating employees
+2026-12-17 16:27:22,684 - INFO - Validating salaries
+2026-12-17 16:27:22,712 - INFO - Transforming salary dataset
+2026-12-17 16:27:22,728 - INFO - Merging all datasets
+2026-12-17 16:27:22,740 - INFO - Generating analytical reports
+2026-12-17 16:28:58,729 - INFO - Data extraction started
+2026-12-17 16:28:58,736 - INFO - Employees extracted: 50
+2026-12-17 16:28:58,736 - INFO - Department extracted: 50
+2026-12-17 16:28:58,737 - INFO - Salary extracted: 50
+2026-12-17 16:28:58,737 - INFO - Cleaning employee dataset
+2026-12-17 16:28:58,750 - INFO - Cleaning department dataset
+2026-12-17 16:28:58,757 - INFO - Cleaning salary dataset
+2026-12-17 16:28:58,777 - INFO - Validating departments
+2026-12-17 16:28:58,800 - INFO - validating employees
+2026-12-17 16:28:58,814 - INFO - Validating salaries
+2026-12-17 16:28:58,843 - INFO - Transforming salary dataset
+2026-12-17 16:28:58,854 - INFO - Merging all datasets
+2026-12-17 16:28:58,866 - INFO - Generating analytical reports
+2026-12-17 16:31:38,508 - INFO - Data extraction started
+2026-12-17 16:31:38,516 - INFO - Employees extracted: 50
+2026-12-17 16:31:38,516 - INFO - Department extracted: 50
+2026-12-17 16:31:38,517 - INFO - Salary extracted: 50
+2026-12-17 16:31:38,517 - INFO - Cleaning employee dataset
+2026-12-17 16:31:38,528 - INFO - Cleaning department dataset
+2026-12-17 16:31:38,534 - INFO - Cleaning salary dataset
+2026-12-17 16:31:38,559 - INFO - Validating departments
+2026-12-17 16:31:38,571 - INFO - validating employees
+2026-12-17 16:31:38,589 - INFO - Validating salaries
+2026-12-17 16:31:38,613 - INFO - Transforming salary dataset
+2026-12-17 16:31:38,625 - INFO - Merging all datasets
+2026-12-17 16:31:38,639 - INFO - Generating analytical reports
+2026-12-17 16:34:03,785 - INFO - Data extraction started
+2026-12-17 16:34:03,792 - INFO - Employees extracted: 50
+2026-12-17 16:34:03,792 - INFO - Department extracted: 50
+2026-12-17 16:34:03,792 - INFO - Salary extracted: 50
+2026-12-17 16:34:03,793 - INFO - Cleaning employee dataset
+2026-12-17 16:34:03,804 - INFO - Cleaning department dataset
+2026-12-17 16:34:03,808 - INFO - Cleaning salary dataset
+2026-12-17 16:34:03,828 - INFO - Validating departments
+2026-12-17 16:34:03,839 - INFO - validating employees
+2026-12-17 16:34:03,857 - INFO - Validating salaries
+2026-12-17 16:34:03,885 - INFO - Transforming salary dataset
+2026-12-17 16:34:03,892 - INFO - Merging all datasets
+2026-12-17 16:34:03,901 - INFO - Generating analytical reports
+2026-12-17 16:46:53,878 - INFO - Data extraction started
+2026-12-17 16:46:53,885 - INFO - Employees extracted: 50
+2026-12-17 16:46:53,885 - INFO - Department extracted: 50
+2026-12-17 16:46:53,886 - INFO - Salary extracted: 50
+2026-12-17 16:46:53,886 - INFO - Cleaning employee dataset
+2026-12-17 16:46:53,897 - INFO - Cleaning department dataset
+2026-12-17 16:46:53,901 - INFO - Cleaning salary dataset
+2026-12-17 16:46:53,942 - INFO - Validating departments
+2026-12-17 16:46:53,962 - INFO - validating employees
+2026-12-17 16:46:54,011 - INFO - Validating salaries
+2026-12-17 16:46:54,050 - INFO - Transforming salary dataset
+2026-12-17 16:46:54,062 - INFO - Merging all datasets
+2026-12-17 16:46:54,073 - INFO - Generating analytical reports
+2026-12-17 16:47:27,338 - INFO - Data extraction started
+2026-12-17 16:47:27,345 - INFO - Employees extracted: 50
+2026-12-17 16:47:27,345 - INFO - Department extracted: 50
+2026-12-17 16:47:27,345 - INFO - Salary extracted: 50
+2026-12-17 16:47:27,346 - INFO - Cleaning employee dataset
+2026-12-17 16:47:27,356 - INFO - Cleaning department dataset
+2026-12-17 16:47:27,362 - INFO - Cleaning salary dataset
+2026-12-17 16:47:27,384 - INFO - Validating departments
+2026-12-17 16:47:27,393 - INFO - validating employees
+2026-12-17 16:47:27,407 - INFO - Validating salaries
+2026-12-17 16:47:27,432 - INFO - Transforming salary dataset
+2026-12-17 16:47:27,443 - INFO - Merging all datasets
+2026-12-17 16:47:27,454 - INFO - Generating analytical reports
+2026-12-17 16:51:24,739 - INFO - Data extraction started
+2026-12-17 16:51:24,744 - INFO - Employees extracted: 50
+2026-12-17 16:51:24,745 - INFO - Department extracted: 50
+2026-12-17 16:51:24,745 - INFO - Salary extracted: 50
+2026-12-17 16:51:24,745 - INFO - Cleaning employee dataset
+2026-12-17 16:51:24,763 - INFO - Cleaning department dataset
+2026-12-17 16:51:24,767 - INFO - Cleaning salary dataset
+2026-12-17 16:51:24,798 - INFO - Validating departments
+2026-12-17 16:51:24,810 - INFO - validating employees
+2026-12-17 16:51:24,829 - INFO - Validating salaries
+2026-12-17 16:51:24,859 - INFO - Transforming salary dataset
+2026-12-17 16:51:24,869 - INFO - Merging all datasets
+2026-12-17 16:51:24,883 - INFO - Generating analytical reports
+2026-12-17 17:10:12,450 - INFO - Data extraction started
+2026-12-17 17:10:12,458 - INFO - Employees extracted: 50
+2026-12-17 17:10:12,459 - INFO - Department extracted: 50
+2026-12-17 17:10:12,459 - INFO - Salary extracted: 50
+2026-12-17 17:10:12,459 - INFO - Cleaning employee dataset
+2026-12-17 17:10:12,470 - INFO - Cleaning department dataset
+2026-12-17 17:10:12,474 - INFO - Cleaning salary dataset
+2026-12-17 17:10:12,507 - INFO - Validating departments
+2026-12-17 17:10:12,518 - INFO - validating employees
+2026-12-17 17:10:12,537 - INFO - Validating salaries
+2026-12-17 17:10:12,566 - INFO - Transforming salary dataset
+2026-12-17 17:10:12,576 - INFO - Merging all datasets
+2026-12-17 17:10:12,590 - INFO - Generating analytical reports
+2026-12-17 21:53:13,187 - INFO - Data extraction started
+2026-12-17 21:53:13,204 - INFO - Employees extracted: 50
+2026-12-17 21:53:13,204 - INFO - Department extracted: 50
+2026-12-17 21:53:13,205 - INFO - Salary extracted: 50
+2026-12-17 21:53:13,205 - INFO - Cleaning employee dataset
+2026-12-17 21:53:13,228 - INFO - Cleaning department dataset
+2026-12-17 21:53:13,232 - INFO - Cleaning salary dataset
+2026-12-17 21:53:13,258 - INFO - Validating departments
+2026-12-17 21:53:13,276 - INFO - validating employees
+2026-12-17 21:53:13,294 - INFO - Validating salaries
+2026-12-17 21:53:13,350 - INFO - Transforming salary dataset
+2026-12-17 21:53:13,454 - INFO - Merging all datasets
+2026-12-17 21:53:13,496 - INFO - Generating analytical reports
+2026-12-17 21:54:55,312 - INFO - Data extraction started
+2026-12-17 21:54:55,320 - INFO - Employees extracted: 50
+2026-12-17 21:54:55,320 - INFO - Department extracted: 50
+2026-12-17 21:54:55,321 - INFO - Salary extracted: 50
+2026-12-17 21:54:55,321 - INFO - Cleaning employee dataset
+2026-12-17 21:54:55,334 - INFO - Cleaning department dataset
+2026-12-17 21:54:55,337 - INFO - Cleaning salary dataset
+2026-12-17 21:54:55,360 - INFO - Validating departments
+2026-12-17 21:54:55,373 - INFO - validating employees
+2026-12-17 21:54:55,387 - INFO - Validating salaries
+2026-12-17 21:54:55,412 - INFO - Transforming salary dataset
+2026-12-17 21:54:55,421 - INFO - Merging all datasets
+2026-12-17 21:54:55,432 - INFO - Generating analytical reports
+2026-12-17 21:57:30,013 - INFO - Data extraction started
+2026-12-17 21:57:30,021 - INFO - Employees extracted: 50
+2026-12-17 21:57:30,021 - INFO - Department extracted: 50
+2026-12-17 21:57:30,022 - INFO - Salary extracted: 50
+2026-12-17 21:57:30,022 - INFO - Cleaning employee dataset
+2026-12-17 21:57:30,037 - INFO - Cleaning department dataset
+2026-12-17 21:57:30,043 - INFO - Cleaning salary dataset
+2026-12-17 21:57:30,067 - INFO - Validating departments
+2026-12-17 21:57:30,078 - INFO - validating employees
+2026-12-17 21:57:30,098 - INFO - Validating salaries
+2026-12-17 21:57:30,133 - INFO - Transforming salary dataset
+2026-12-17 21:57:30,150 - INFO - Merging all datasets
+2026-12-17 21:57:30,172 - INFO - Generating analytical reports
+2026-12-17 22:00:27,751 - INFO - Data extraction started
+2026-12-17 22:00:27,757 - INFO - Employees extracted: 50
+2026-12-17 22:00:27,757 - INFO - Department extracted: 50
+2026-12-17 22:00:27,758 - INFO - Salary extracted: 50
+2026-12-17 22:00:27,759 - INFO - Cleaning employee dataset
+2026-12-17 22:00:27,773 - INFO - Cleaning department dataset
+2026-12-17 22:00:27,778 - INFO - Cleaning salary dataset
+2026-12-17 22:00:27,804 - INFO - Validating departments
+2026-12-17 22:00:27,819 - INFO - validating employees
+2026-12-17 22:00:27,831 - INFO - Validating salaries
+2026-12-17 22:00:27,861 - INFO - Transforming salary dataset
+2026-12-17 22:00:27,902 - INFO - Merging all datasets
+2026-12-17 22:00:27,913 - INFO - Generating analytical reports
+2026-12-17 22:03:45,246 - INFO - Data extraction started
+2026-12-17 22:03:45,252 - INFO - Employees extracted: 50
+2026-12-17 22:03:45,252 - INFO - Department extracted: 50
+2026-12-17 22:03:45,253 - INFO - Salary extracted: 50
+2026-12-17 22:03:45,253 - INFO - Cleaning employee dataset
+2026-12-17 22:03:45,263 - INFO - Cleaning department dataset
+2026-12-17 22:03:45,269 - INFO - Cleaning salary dataset
+2026-12-17 22:03:45,292 - INFO - Validating departments
+2026-12-17 22:03:45,303 - INFO - validating employees
+2026-12-17 22:03:45,324 - INFO - Validating salaries
+2026-12-17 22:03:45,350 - INFO - Transforming salary dataset
+2026-12-17 22:03:45,363 - INFO - Merging all datasets
+2026-12-17 22:03:45,374 - INFO - Generating analytical reports
+2026-12-17 22:07:39,926 - INFO - Data extraction started
+2026-12-17 22:07:39,933 - INFO - Employees extracted: 50
+2026-12-17 22:07:39,934 - INFO - Department extracted: 50
+2026-12-17 22:07:39,934 - INFO - Salary extracted: 50
+2026-12-17 22:07:39,934 - INFO - Cleaning employee dataset
+2026-12-17 22:07:39,952 - INFO - Cleaning department dataset
+2026-12-17 22:07:39,959 - INFO - Cleaning salary dataset
+2026-12-17 22:07:39,977 - INFO - Validating departments
+2026-12-17 22:07:39,992 - INFO - validating employees
+2026-12-17 22:07:40,003 - INFO - Validating salaries
+2026-12-17 22:07:40,052 - INFO - Transforming salary dataset
+2026-12-17 22:07:40,066 - INFO - Merging all datasets
+2026-12-17 22:07:40,077 - INFO - Generating analytical reports
+2026-12-17 22:13:24,788 - INFO - Data extraction started
+2026-12-17 22:13:24,795 - INFO - Employees extracted: 50
+2026-12-17 22:13:24,795 - INFO - Department extracted: 50
+2026-12-17 22:13:24,795 - INFO - Salary extracted: 50
+2026-12-17 22:13:24,796 - INFO - Cleaning employee dataset
+2026-12-17 22:13:24,805 - INFO - Cleaning department dataset
+2026-12-17 22:13:24,810 - INFO - Cleaning salary dataset
+2026-12-17 22:13:24,837 - INFO - Validating departments
+2026-12-17 22:13:24,848 - INFO - validating employees
+2026-12-17 22:13:24,868 - INFO - Validating salaries
+2026-12-17 22:13:24,931 - INFO - Transforming salary dataset
+2026-12-17 22:13:24,945 - INFO - Merging all datasets
+2026-12-17 22:13:24,957 - INFO - Generating analytical reports
+2026-12-17 22:17:41,783 - INFO - Data extraction started
+2026-12-17 22:17:41,788 - INFO - Employees extracted: 50
+2026-12-17 22:17:41,789 - INFO - Department extracted: 50
+2026-12-17 22:17:41,789 - INFO - Salary extracted: 50
+2026-12-17 22:17:41,789 - INFO - Cleaning employee dataset
+2026-12-17 22:17:41,798 - INFO - Cleaning department dataset
+2026-12-17 22:17:41,803 - INFO - Cleaning salary dataset
+2026-12-17 22:17:41,827 - INFO - Validating departments
+2026-12-17 22:17:41,865 - INFO - validating employees
+2026-12-17 22:17:41,899 - INFO - Validating salaries
+2026-12-17 22:17:41,930 - INFO - Transforming salary dataset
+2026-12-17 22:17:41,937 - INFO - Merging all datasets
+2026-12-17 22:17:41,947 - INFO - Generating analytical reports
+2026-12-18 09:34:05,047 - INFO - Data extraction started
+2026-12-18 09:34:05,062 - INFO - Employees extracted: 50
+2026-12-18 09:34:05,063 - INFO - Department extracted: 50
+2026-12-18 09:34:05,063 - INFO - Salary extracted: 50
+2026-12-18 09:34:05,063 - INFO - Cleaning employee dataset
+2026-12-18 09:34:05,082 - INFO - Cleaning department dataset
+2026-12-18 09:34:05,087 - INFO - Cleaning salary dataset
+2026-12-18 09:34:05,113 - INFO - Validating departments
+2026-12-18 09:34:05,132 - INFO - validating employees
+2026-12-18 09:34:05,147 - INFO - Validating salaries
+2026-12-18 09:34:05,183 - INFO - Transforming salary dataset
+2026-12-18 09:34:05,195 - INFO - Merging all datasets
+2026-12-18 09:34:05,212 - INFO - Generating analytical reports
+2026-12-20 19:46:45,077 - INFO - Data extraction started
+2026-12-20 19:46:45,095 - INFO - Employees extracted: 50
+2026-12-20 19:46:45,096 - INFO - Department extracted: 50
+2026-12-20 19:46:45,097 - INFO - Salary extracted: 50
+2026-12-20 19:46:45,097 - INFO - Exploring dataset: employee
+2026-12-20 19:46:45,163 - INFO - Exploration Completed

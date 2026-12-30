@@ -3,11 +3,11 @@ from fastapi import HTTPException
 from sqlalchemy.orm import Session
 from sqlalchemy.exc import SQLAlchemyError , IntegrityError
 from models.employee_model import Employee
-from schemas.employee_schema import (EmployeeCreate,EmployeeBase,EmployeeResponse)
+from schemas.employee_schema import (EmployeeCreate,EmployeeResponse)
 #from config.logger import logger
 
 
-#create employee
+# create employee
 def create_employee(request: EmployeeCreate, db:Session):
     try:
         #check whether employee email already exist
@@ -55,15 +55,37 @@ def create_employee(request: EmployeeCreate, db:Session):
             detail="Unable to Create employee"
         )
 
-#get employee by id
-def GetEmployeeById(request: EmployeeResponse, Employee_id:int, db:Session):
-        return db.query(Employee).filter(
-                Employee.employee_id == Employee_id
+# get employee by id
+def get_employee_by_id( employee_id:int, db:Session):
+        employee = db.query(Employee).filter(
+                Employee.employee_id == employee_id
             ).first()
-#update 
-#delete
-def DeleteEmployee(request:EmployeeResponse, db: Session, Employee_id: int):
-    employee = GetEmployeeById(db, Employee_id)
+        return employee
+
+
+# update employee
+def update_employee(employee_id: int,request:EmployeeResponse,db:Session):
+
+    try:
+        employee = get_employee_by_id(employee_id,db)
+
+        employee.employee_name = request.employee_name
+        employee.email=request.email,
+        employee.salary=request.salary,
+        employee.city=request.city
+        db.commit()
+
+        db.refresh(employee)
+        return employee
+    
+    finally:
+         pass
+
+
+    
+# delete Employee
+def delete_Employee(employee_id: int, db: Session):
+    employee = get_employee_by_id(employee_id,db)
 
     if employee is None:
         return None

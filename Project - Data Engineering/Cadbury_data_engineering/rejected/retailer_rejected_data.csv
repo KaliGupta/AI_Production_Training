@@ -1,0 +1,11 @@
+retailer_id,retailer_name,retailer_type,city,state,region,contact_number,registration_date,status,rejected_reason
+R091,,supermarket,Delhi,Delhi,north,1200000091,2018-11-22,active,Invalid retailer name;
+R092,city_retail,retailer,Mumbai,Maharashtra,west,12345,2023-03-17,active,Invalid Contact No;
+R093,national_traders,distributor,Pune,Maharashtra,central,1200000093,2018-12-04,active,Invalid region;
+R094,smart_bazaar,supermarket,Bengaluru,Karnataka,south,1200000094,,active,Invalid Registration date;
+R095,eastern_stores,retailer,,West_Bengal,east,1200000095,2023-10-21,active,Invalid city name;
+R096,urban_distributors_noida_1,supermarket,Noida,,north,1200000096,2018-02-05,active,Invalid state;
+R097,unity_retail_jaipur_1,retailer,Jaipur,Rajasthan,north,invalid,2018-06-03,active,Invalid Contact No;
+RET098,metro_retail_lucknow_1,distributor,Lucknow,Uttar_Pradesh,north,1200000098,2018-08-10,active,Invalid Retailer ID;
+R099,lotus_supermarket_ahmedabad_1,retailer,Ahmedabad,Gujarat,west,1200000099,,active,Invalid Registration date;
+R001,fresh_mart,supermarket,Delhi,Delhi,north,1200000001,2018-11-22,active,Duplicate Retailer ID;

@@ -1,0 +1,6 @@
+product_id,product_name,category,weight_grams,cost_price,selling_price,manufacturing_location,status,rejected_reason
+P003,Perk,Wafer,30,10.0,20.0,Malanpur,Active,Invalid product id;
+P047,,Chocolate,40,18.0,35.0,Pune,Active,Missing product name;
+P048,Dairy Milk Mini,Chocolate,20,-5.0,20.0,Baddi,Active,Invalid cost price;
+PROD49,Gems Family Pack,Confectionery,0,12.0,30.0,Sri City,Active,Invalid product id;Invalid weight grams;
+P050,Silk Special Pack,Chocolate,100,100.0,80.0,Pune,Unknown,Invalid selling price;Invalid status ;

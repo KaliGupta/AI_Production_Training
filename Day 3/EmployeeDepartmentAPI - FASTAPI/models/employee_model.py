@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Integer, String, Numeric,create_engine
+from sqlalchemy import Column, Integer, String, Numeric
 
 from sqlalchemy.orm import relationship
 

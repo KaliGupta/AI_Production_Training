@@ -7,15 +7,15 @@ from config.database import Base
 
 class Department(Base):
 
-    __tablename__ = "department"
+    __tablename__ = "Department"
 
-    Department_Id = Column(
+    department_id = Column(
         Integer,
         primary_key=True,
         autoincrement=True
     )
 
-    Department_Name = Column(
+    department_name = Column(
         String(100),
         nullable=False
     )

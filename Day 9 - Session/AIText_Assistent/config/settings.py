@@ -1,0 +1,9 @@
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+
+AZURE_OPENAI_ENDPOINT = os.getenv("AZURE_OPENAI_ENDPOINT")
+AZURE_OPENAI_APIKEY = os.getenv("AZURE_OPENAI_APIKEY")
+AZURE_OPENAI_DEPLOYMENTNAME = os.getenv("AZURE_OPENAI_DEPLOYMENTNAME")

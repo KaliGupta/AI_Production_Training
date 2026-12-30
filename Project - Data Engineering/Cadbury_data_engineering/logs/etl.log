@@ -1,0 +1,856 @@
+2026-12-20 18:45:19,920 - INFO - Data Extraction Started
+2026-12-20 18:45:19,935 - INFO - Product data extraction completed
+2026-12-20 19:04:27,448 - INFO - Data Extraction Started
+2026-12-20 19:04:27,452 - INFO - Product data extraction completed
+2026-12-20 19:04:27,452 - INFO - Exploration started : Product
+2026-12-20 19:21:49,314 - INFO - Data Extraction Started
+2026-12-20 19:21:49,317 - INFO - Product data extraction completed
+2026-12-20 19:21:49,317 - INFO - Exploration started : Product
+2026-12-20 19:22:03,811 - INFO - Data Extraction Started
+2026-12-20 19:22:03,814 - INFO - Product data extraction completed
+2026-12-20 19:22:03,814 - INFO - Exploration started : Product
+2026-12-20 19:45:06,703 - INFO - Data Extraction Started
+2026-12-20 19:45:06,708 - INFO - Product data extraction completed
+2026-12-20 19:45:06,709 - INFO - Exploration started : Product
+2026-12-20 19:45:21,881 - INFO - Data Extraction Started
+2026-12-20 19:45:21,884 - INFO - Product data extraction completed
+2026-12-20 19:45:21,885 - INFO - Exploration started : Product
+2026-12-20 21:09:43,715 - INFO - Data Extraction Started
+2026-12-20 21:09:43,718 - INFO - Product data extraction completed
+2026-12-20 21:09:43,718 - INFO - Exploration started : Product
+2026-12-20 21:09:43,793 - INFO - Cleaning of product dataset
+2026-12-20 21:10:15,334 - INFO - Data Extraction Started
+2026-12-20 21:10:15,338 - INFO - Product data extraction completed
+2026-12-20 21:10:15,338 - INFO - Exploration started : Product
+2026-12-20 21:10:15,406 - INFO - Cleaning of product dataset
+2026-12-20 21:12:33,070 - INFO - Data Extraction Started
+2026-12-20 21:12:33,074 - INFO - Product data extraction completed
+2026-12-20 21:12:33,074 - INFO - Exploration started : Product
+2026-12-20 21:12:33,143 - INFO - Cleaning of product dataset
+2026-12-20 21:13:58,665 - INFO - Data Extraction Started
+2026-12-20 21:13:58,668 - INFO - Product data extraction completed
+2026-12-20 21:13:58,668 - INFO - Exploration started : Product
+2026-12-20 21:13:58,737 - INFO - Cleaning of product dataset
+2026-12-20 21:14:46,962 - INFO - Data Extraction Started
+2026-12-20 21:14:46,965 - INFO - Product data extraction completed
+2026-12-20 21:14:46,965 - INFO - Exploration started : Product
+2026-12-20 21:14:47,102 - INFO - Cleaning of product dataset
+2026-12-20 21:15:17,161 - INFO - Data Extraction Started
+2026-12-20 21:15:17,164 - INFO - Product data extraction completed
+2026-12-20 21:15:17,165 - INFO - Exploration started : Product
+2026-12-20 21:15:17,229 - INFO - Cleaning of product dataset
+2026-12-20 21:16:50,652 - INFO - Data Extraction Started
+2026-12-20 21:16:50,655 - INFO - Product data extraction completed
+2026-12-20 21:16:50,655 - INFO - Exploration started : Product
+2026-12-20 21:16:50,721 - INFO - Cleaning of product dataset
+2026-12-20 21:19:15,512 - INFO - Data Extraction Started
+2026-12-20 21:19:15,516 - INFO - Product data extraction completed
+2026-12-20 21:19:15,517 - INFO - Exploration started : Product
+2026-12-20 21:19:15,587 - INFO - Cleaning of product dataset
+2026-12-20 23:32:06,310 - INFO - Data Extraction Started
+2026-12-20 23:32:06,312 - INFO - Product data extraction
+2026-12-20 23:32:06,312 - INFO - Exploration started : Product
+2026-12-20 23:32:06,348 - INFO - Cleaning of product dataset
+2026-12-20 23:32:06,351 - INFO - Validating Products
+2026-12-20 23:33:38,522 - INFO - Data Extraction Started
+2026-12-20 23:33:38,525 - INFO - Product data extraction
+2026-12-20 23:33:38,525 - INFO - Exploration started : Product
+2026-12-20 23:33:38,557 - INFO - Cleaning of product dataset
+2026-12-20 23:33:38,561 - INFO - Validating Products
+2026-12-20 23:35:47,393 - INFO - Data Extraction Started
+2026-12-20 23:35:47,395 - INFO - Product data extraction
+2026-12-20 23:35:47,395 - INFO - Exploration started : Product
+2026-12-20 23:35:47,432 - INFO - Cleaning of product dataset
+2026-12-20 23:35:47,435 - INFO - Validating Products
+2026-12-20 23:36:28,697 - INFO - Data Extraction Started
+2026-12-20 23:36:28,699 - INFO - Product data extraction
+2026-12-20 23:36:28,699 - INFO - Exploration started : Product
+2026-12-20 23:36:28,727 - INFO - Cleaning of product dataset
+2026-12-20 23:36:28,730 - INFO - Validating Products
+2026-12-20 23:38:08,513 - INFO - Data Extraction Started
+2026-12-20 23:38:08,516 - INFO - Product data extraction
+2026-12-20 23:38:08,516 - INFO - Exploration started : Product
+2026-12-20 23:38:08,550 - INFO - Cleaning of product dataset
+2026-12-20 23:38:08,554 - INFO - Validating Products
+2026-12-20 23:40:02,184 - INFO - Data Extraction Started
+2026-12-20 23:40:02,187 - INFO - Product data extraction
+2026-12-20 23:40:02,187 - INFO - Exploration started : Product
+2026-12-20 23:40:02,225 - INFO - Cleaning of product dataset
+2026-12-20 23:40:02,227 - INFO - Validating Products
+2026-12-20 23:44:41,851 - INFO - Data Extraction Started
+2026-12-20 23:44:41,853 - INFO - Product data extraction
+2026-12-20 23:44:41,853 - INFO - Exploration started : Product
+2026-12-20 23:44:41,883 - INFO - Cleaning of product dataset
+2026-12-20 23:44:41,889 - INFO - Validating Products
+2026-12-20 23:46:02,144 - INFO - Data Extraction Started
+2026-12-20 23:46:02,147 - INFO - Product data extraction
+2026-12-20 23:46:02,147 - INFO - Exploration started : Product
+2026-12-20 23:46:02,176 - INFO - Cleaning of product dataset
+2026-12-20 23:46:02,180 - INFO - Validating Products
+2026-12-20 23:47:55,197 - INFO - Data Extraction Started
+2026-12-20 23:47:55,199 - INFO - Product data extraction
+2026-12-20 23:47:55,199 - INFO - Exploration started : Product
+2026-12-20 23:47:55,227 - INFO - Cleaning of product dataset
+2026-12-20 23:47:55,229 - INFO - Validating Products
+2026-12-20 23:50:23,734 - INFO - Data Extraction Started
+2026-12-20 23:50:23,737 - INFO - Product data extraction
+2026-12-20 23:50:23,737 - INFO - Exploration started : Product
+2026-12-20 23:50:23,780 - INFO - Cleaning of product dataset
+2026-12-20 23:50:23,785 - INFO - Validating Products
+2026-12-21 00:37:14,089 - INFO - Data Extraction Started
+2026-12-21 00:37:14,142 - INFO - Product data extraction
+2026-12-21 00:37:14,151 - INFO - Exploration started : Product
+2026-12-21 00:37:14,232 - INFO - Cleaning of product dataset
+2026-12-21 00:37:14,238 - INFO - Validating Products
+2026-12-21 00:37:41,961 - INFO - Data Extraction Started
+2026-12-21 00:37:41,965 - INFO - Product data extraction
+2026-12-21 00:37:41,965 - INFO - Exploration started : Product
+2026-12-21 00:37:42,045 - INFO - Cleaning of product dataset
+2026-12-21 00:37:42,052 - INFO - Validating Products
+2026-12-21 00:39:51,743 - INFO - Data Extraction Started
+2026-12-21 00:39:51,746 - INFO - Product data extraction
+2026-12-21 00:39:51,746 - INFO - Exploration started : Product
+2026-12-21 00:39:51,809 - INFO - Cleaning of product dataset
+2026-12-21 00:39:51,814 - INFO - Validating Products
+2026-12-21 00:40:07,579 - INFO - Data Extraction Started
+2026-12-21 00:40:07,586 - INFO - Product data extraction
+2026-12-21 00:40:07,587 - INFO - Exploration started : Product
+2026-12-21 00:40:07,658 - INFO - Cleaning of product dataset
+2026-12-21 00:40:07,663 - INFO - Validating Products
+2026-12-21 00:41:22,054 - INFO - Data Extraction Started
+2026-12-21 00:41:22,058 - INFO - Product data extraction
+2026-12-21 00:41:22,059 - INFO - Exploration started : Product
+2026-12-21 00:41:22,117 - INFO - Cleaning of product dataset
+2026-12-21 00:41:22,123 - INFO - Validating Products
+2026-12-21 00:41:35,431 - INFO - Data Extraction Started
+2026-12-21 00:41:35,435 - INFO - Product data extraction
+2026-12-21 00:41:35,435 - INFO - Exploration started : Product
+2026-12-21 00:41:35,574 - INFO - Cleaning of product dataset
+2026-12-21 00:41:35,581 - INFO - Validating Products
+2026-12-21 00:42:48,756 - INFO - Data Extraction Started
+2026-12-21 00:42:48,758 - INFO - Product data extraction
+2026-12-21 00:42:48,758 - INFO - Exploration started : Product
+2026-12-21 00:42:48,813 - INFO - Cleaning of product dataset
+2026-12-21 00:42:48,820 - INFO - Validating Products
+2026-12-21 00:43:12,323 - INFO - Data Extraction Started
+2026-12-21 00:43:12,326 - INFO - Product data extraction
+2026-12-21 00:43:12,327 - INFO - Exploration started : Product
+2026-12-21 00:43:12,389 - INFO - Cleaning of product dataset
+2026-12-21 00:43:12,396 - INFO - Validating Products
+2026-12-21 00:43:34,006 - INFO - Data Extraction Started
+2026-12-21 00:43:34,008 - INFO - Product data extraction
+2026-12-21 00:43:34,009 - INFO - Exploration started : Product
+2026-12-21 00:43:34,060 - INFO - Cleaning of product dataset
+2026-12-21 00:43:34,067 - INFO - Validating Products
+2026-12-21 00:44:05,646 - INFO - Data Extraction Started
+2026-12-21 00:44:05,650 - INFO - Product data extraction
+2026-12-21 00:44:05,651 - INFO - Exploration started : Product
+2026-12-21 00:44:05,718 - INFO - Cleaning of product dataset
+2026-12-21 00:44:05,726 - INFO - Validating Products
+2026-12-21 00:44:23,023 - INFO - Data Extraction Started
+2026-12-21 00:44:23,027 - INFO - Product data extraction
+2026-12-21 00:44:23,027 - INFO - Exploration started : Product
+2026-12-21 00:44:23,090 - INFO - Cleaning of product dataset
+2026-12-21 00:44:23,097 - INFO - Validating Products
+2026-12-21 00:50:47,013 - INFO - Data Extraction Started
+2026-12-21 00:50:47,017 - INFO - Product data extraction
+2026-12-21 00:50:47,017 - INFO - Exploration started : Product
+2026-12-21 00:50:47,086 - INFO - Cleaning of product dataset
+2026-12-21 00:54:07,261 - INFO - Data Extraction Started
+2026-12-21 00:54:07,264 - INFO - Product data extraction
+2026-12-21 00:54:07,265 - INFO - Exploration started : Product
+2026-12-21 00:54:07,331 - INFO - Cleaning of product dataset
+2026-12-21 00:54:31,978 - INFO - Data Extraction Started
+2026-12-21 00:54:31,981 - INFO - Product data extraction
+2026-12-21 00:54:31,981 - INFO - Exploration started : Product
+2026-12-21 00:54:32,023 - INFO - Cleaning of product dataset
+2026-12-21 00:54:32,030 - INFO - Validating Products
+2026-12-21 00:55:17,624 - INFO - Data Extraction Started
+2026-12-21 00:55:17,629 - INFO - Product data extraction
+2026-12-21 00:55:17,643 - INFO - Exploration started : Product
+2026-12-21 00:55:17,690 - INFO - Cleaning of product dataset
+2026-12-21 00:55:17,697 - INFO - Validating Products
+2026-12-21 00:55:38,614 - INFO - Data Extraction Started
+2026-12-21 00:55:38,617 - INFO - Product data extraction
+2026-12-21 00:55:38,618 - INFO - Exploration started : Product
+2026-12-21 00:55:38,710 - INFO - Cleaning of product dataset
+2026-12-21 00:55:38,717 - INFO - Validating Products
+2026-12-21 00:57:57,345 - INFO - Data Extraction Started
+2026-12-21 00:57:57,349 - INFO - Product data extraction
+2026-12-21 00:57:57,349 - INFO - Exploration started : Product
+2026-12-21 00:57:57,417 - INFO - Cleaning of product dataset
+2026-12-21 00:57:57,423 - INFO - Validating Products
+2026-12-21 00:58:16,949 - INFO - Data Extraction Started
+2026-12-21 00:58:16,954 - INFO - Product data extraction
+2026-12-21 00:58:16,954 - INFO - Exploration started : Product
+2026-12-21 00:58:17,006 - INFO - Cleaning of product dataset
+2026-12-21 00:58:17,011 - INFO - Validating Products
+2026-12-21 00:59:17,010 - INFO - Data Extraction Started
+2026-12-21 00:59:17,014 - INFO - Product data extraction
+2026-12-21 00:59:17,014 - INFO - Exploration started : Product
+2026-12-21 00:59:17,071 - INFO - Cleaning of product dataset
+2026-12-21 00:59:17,075 - INFO - Validating Products
+2026-12-21 01:17:12,774 - INFO - Data Extraction Started
+2026-12-21 01:17:12,788 - INFO - Product data extraction
+2026-12-21 01:17:12,788 - INFO - Exploration started : Product
+2026-12-21 01:17:12,891 - INFO - Cleaning of product dataset
+2026-12-21 01:17:12,901 - INFO - Validating Products
+2026-12-21 01:17:12,940 - INFO - Product data loading ...
+2026-12-21 01:17:43,413 - INFO - Data Extraction Started
+2026-12-21 01:17:43,417 - INFO - Product data extraction
+2026-12-21 01:17:43,417 - INFO - Exploration started : Product
+2026-12-21 01:17:43,482 - INFO - Cleaning of product dataset
+2026-12-21 01:17:43,494 - INFO - Validating Products
+2026-12-21 01:17:43,514 - INFO - Product data loading ...
+2026-12-21 01:19:21,142 - INFO - Data Extraction Started
+2026-12-21 01:19:21,149 - INFO - Product data extraction
+2026-12-21 01:19:21,150 - INFO - Exploration started : Product
+2026-12-21 01:19:21,218 - INFO - Cleaning of product dataset
+2026-12-21 01:19:21,224 - INFO - Validating Products
+2026-12-21 01:19:21,239 - INFO - Product data loading ...
+2026-12-21 01:21:27,424 - INFO - Data Extraction Started
+2026-12-21 01:21:27,427 - INFO - Product data extraction
+2026-12-21 01:21:27,427 - INFO - Exploration started : Product
+2026-12-21 01:21:27,536 - INFO - Cleaning of product dataset
+2026-12-21 01:21:27,543 - INFO - Validating Products
+2026-12-21 01:21:27,563 - INFO - Product data loading ...
+2026-12-21 01:23:10,042 - INFO - Data Extraction Started
+2026-12-21 01:23:10,045 - INFO - Product data extraction
+2026-12-21 01:23:10,045 - INFO - Exploration started : Product
+2026-12-21 01:23:10,097 - INFO - Cleaning of product dataset
+2026-12-21 01:23:10,103 - INFO - Validating Products
+2026-12-21 01:23:10,120 - INFO - Product data loading ...
+2026-12-21 01:23:10,288 - INFO - Data loading completed
+2026-12-21 01:28:15,149 - INFO - Data Extraction Started
+2026-12-21 01:28:15,153 - INFO - Product data extraction
+2026-12-21 01:28:15,153 - INFO - Exploration started : Product
+2026-12-21 01:28:15,208 - INFO - Cleaning of product dataset
+2026-12-21 01:28:15,214 - INFO - Validating Products
+2026-12-21 01:28:15,232 - INFO - Transforming product dataset
+2026-12-21 01:29:32,685 - INFO - Data Extraction Started
+2026-12-21 01:29:32,690 - INFO - Product data extraction
+2026-12-21 01:29:32,690 - INFO - Exploration started : Product
+2026-12-21 01:29:32,751 - INFO - Cleaning of product dataset
+2026-12-21 01:29:32,756 - INFO - Validating Products
+2026-12-21 01:29:49,227 - INFO - Data Extraction Started
+2026-12-21 01:29:49,231 - INFO - Product data extraction
+2026-12-21 01:29:49,231 - INFO - Exploration started : Product
+2026-12-21 01:29:49,292 - INFO - Cleaning of product dataset
+2026-12-21 01:29:49,300 - INFO - Validating Products
+2026-12-21 01:29:49,315 - INFO - Transforming product dataset
+2026-12-21 01:31:05,301 - INFO - Data Extraction Started
+2026-12-21 01:31:05,304 - INFO - Product data extraction
+2026-12-21 01:31:05,304 - INFO - Exploration started : Product
+2026-12-21 01:31:05,437 - INFO - Cleaning of product dataset
+2026-12-21 01:31:05,446 - INFO - Validating Products
+2026-12-21 01:31:05,464 - INFO - Transforming product dataset
+2026-12-21 01:31:05,469 - INFO - Product data loading ...
+2026-12-21 01:31:05,622 - INFO - Data loading completed
+2026-12-21 01:31:36,218 - INFO - Data Extraction Started
+2026-12-21 01:31:36,230 - INFO - Product data extraction
+2026-12-21 01:31:36,231 - INFO - Exploration started : Product
+2026-12-21 01:31:36,393 - INFO - Cleaning of product dataset
+2026-12-21 01:31:36,400 - INFO - Validating Products
+2026-12-21 01:31:36,418 - INFO - Transforming product dataset
+2026-12-21 01:31:36,424 - INFO - Product data loading ...
+2026-12-21 01:31:36,554 - INFO - Data loading completed
+2026-12-21 01:37:08,284 - INFO - Data Extraction Started
+2026-12-21 01:37:08,288 - INFO - Product data extraction
+2026-12-21 01:37:08,288 - INFO - Exploration started : Product
+2026-12-21 01:37:08,345 - INFO - Cleaning of product dataset
+2026-12-21 01:37:08,350 - INFO - Validating Products
+2026-12-21 01:38:25,143 - INFO - Data Extraction Started
+2026-12-21 01:38:25,148 - INFO - Product data extraction
+2026-12-21 01:38:25,157 - INFO - Exploration started : Product
+2026-12-21 01:38:25,248 - INFO - Cleaning of product dataset
+2026-12-21 01:38:25,255 - INFO - Validating Products
+2026-12-21 01:38:50,833 - INFO - Data Extraction Started
+2026-12-21 01:38:50,838 - INFO - Product data extraction
+2026-12-21 01:38:50,838 - INFO - Exploration started : Product
+2026-12-21 01:38:50,936 - INFO - Cleaning of product dataset
+2026-12-21 01:38:50,941 - INFO - Validating Products
+2026-12-21 01:38:50,958 - INFO - Transforming product dataset
+2026-12-21 01:39:39,509 - INFO - Data Extraction Started
+2026-12-21 01:39:39,513 - INFO - Product data extraction
+2026-12-21 01:39:39,513 - INFO - Exploration started : Product
+2026-12-21 01:39:39,565 - INFO - Cleaning of product dataset
+2026-12-21 01:39:39,571 - INFO - Validating Products
+2026-12-21 01:39:39,585 - INFO - Transforming product dataset
+2026-12-21 01:39:39,591 - INFO - Product data loading ...
+2026-12-21 01:39:39,773 - INFO - Data loading completed
+2026-12-21 01:47:34,850 - INFO - Data Extraction Started
+2026-12-21 01:47:34,854 - INFO - Product data extraction
+2026-12-21 01:47:34,854 - INFO - Exploration started : Product
+2026-12-21 01:47:34,911 - INFO - Cleaning of product dataset
+2026-12-21 01:47:34,918 - INFO - Validating Products
+2026-12-21 01:47:34,933 - INFO - Transforming product dataset
+2026-12-21 01:47:34,938 - INFO - Product data loading ...
+2026-12-21 01:47:35,067 - INFO - Data loading completed
+2026-12-21 01:48:54,412 - INFO - Data Extraction Started
+2026-12-21 01:48:54,415 - INFO - Product data extraction
+2026-12-21 01:48:54,416 - INFO - Exploration started : Product
+2026-12-21 01:48:54,507 - INFO - Cleaning of product dataset
+2026-12-21 01:48:54,513 - INFO - Validating Products
+2026-12-21 01:48:54,529 - INFO - Transforming product dataset
+2026-12-21 01:48:54,535 - INFO - Product data loading ...
+2026-12-21 01:48:54,632 - INFO - Data loading completed
+2026-12-21 01:50:21,290 - INFO - Data Extraction Started
+2026-12-21 01:50:21,294 - INFO - Product data extraction
+2026-12-21 01:50:21,294 - INFO - Exploration started : Product
+2026-12-21 01:50:21,351 - INFO - Cleaning of product dataset
+2026-12-21 01:50:21,356 - INFO - Validating Products
+2026-12-21 01:50:21,371 - INFO - Transforming product dataset
+2026-12-21 01:50:21,374 - INFO - Product data loading ...
+2026-12-21 01:50:21,477 - INFO - Data loading completed
+2026-12-21 01:50:21,488 - INFO - Cleaned csv file genrated
+2026-12-21 01:51:34,419 - INFO - Data Extraction Started
+2026-12-21 01:51:34,423 - INFO - Product data extraction
+2026-12-21 01:51:34,423 - INFO - Exploration started : Product
+2026-12-21 01:51:34,505 - INFO - Cleaning of product dataset
+2026-12-21 01:51:34,515 - INFO - Validating Products
+2026-12-21 01:51:34,538 - INFO - Transforming product dataset
+2026-12-21 01:51:34,542 - INFO - Product data loading ...
+2026-12-21 01:51:34,639 - INFO - Data loading completed
+2026-12-21 01:51:34,648 - INFO - Cleaned csv file genrated
+2026-12-21 01:51:34,651 - INFO - Rejected csv file genrated
+2026-12-22 21:53:18,759 - INFO - Extraction of retailer data started
+2026-12-22 21:53:55,808 - INFO - Extraction of retailer data started
+2026-12-22 21:54:17,668 - INFO - Extraction of retailer data started
+2026-12-22 21:54:17,690 - INFO - Extraction completed
+2026-12-22 22:09:29,014 - INFO - Extraction of retailer data started
+2026-12-22 22:09:29,017 - INFO - Extraction completed
+2026-12-22 22:09:29,017 - INFO - Retailer data exploration started
+2026-12-25 18:16:46,863 - INFO - Extraction of retailer data started
+2026-12-25 18:16:46,874 - INFO - Extraction completed
+2026-12-25 18:16:46,874 - INFO - Retailer data exploration started
+2026-12-25 18:16:46,906 - INFO - Cleaning retailer dataset.
+2026-12-25 18:17:28,793 - INFO - Extraction of retailer data started
+2026-12-25 18:17:28,795 - INFO - Extraction completed
+2026-12-25 18:17:28,795 - INFO - Retailer data exploration started
+2026-12-25 18:17:28,814 - INFO - Cleaning retailer dataset.
+2026-12-25 18:18:38,581 - INFO - Extraction of retailer data started
+2026-12-25 18:18:38,583 - INFO - Extraction completed
+2026-12-25 18:18:38,583 - INFO - Retailer data exploration started
+2026-12-25 18:18:38,605 - INFO - Cleaning retailer dataset.
+2026-12-25 19:20:36,209 - INFO - Extraction of retailer data started
+2026-12-25 19:20:36,212 - INFO - Extraction completed
+2026-12-25 19:20:36,212 - INFO - Retailer data exploration started
+2026-12-25 19:20:36,233 - INFO - Cleaning retailer dataset.
+2026-12-25 19:20:36,243 - INFO - Validating retailer dataset
+2026-12-25 19:21:09,268 - INFO - Extraction of retailer data started
+2026-12-25 19:21:09,270 - INFO - Extraction completed
+2026-12-25 19:21:09,271 - INFO - Retailer data exploration started
+2026-12-25 19:21:09,295 - INFO - Cleaning retailer dataset.
+2026-12-25 19:21:09,305 - INFO - Validating retailer dataset
+2026-12-25 19:22:30,290 - INFO - Extraction of retailer data started
+2026-12-25 19:22:30,293 - INFO - Extraction completed
+2026-12-25 19:22:30,294 - INFO - Retailer data exploration started
+2026-12-25 19:22:30,313 - INFO - Cleaning retailer dataset.
+2026-12-25 19:22:30,321 - INFO - Validating retailer dataset
+2026-12-25 19:25:11,611 - INFO - Extraction of retailer data started
+2026-12-25 19:25:11,613 - INFO - Extraction completed
+2026-12-25 19:25:11,613 - INFO - Retailer data exploration started
+2026-12-25 19:25:11,637 - INFO - Cleaning retailer dataset.
+2026-12-25 19:25:11,694 - INFO - Validating retailer dataset
+2026-12-25 19:25:31,272 - INFO - Extraction of retailer data started
+2026-12-25 19:25:31,275 - INFO - Extraction completed
+2026-12-25 19:25:31,275 - INFO - Retailer data exploration started
+2026-12-25 19:25:31,295 - INFO - Cleaning retailer dataset.
+2026-12-25 19:25:31,305 - INFO - Validating retailer dataset
+2026-12-25 19:26:09,280 - INFO - Extraction of retailer data started
+2026-12-25 19:26:09,283 - INFO - Extraction completed
+2026-12-25 19:26:09,283 - INFO - Retailer data exploration started
+2026-12-25 19:26:09,306 - INFO - Cleaning retailer dataset.
+2026-12-25 19:26:09,318 - INFO - Validating retailer dataset
+2026-12-25 19:27:33,604 - INFO - Extraction of retailer data started
+2026-12-25 19:27:33,607 - INFO - Extraction completed
+2026-12-25 19:27:33,608 - INFO - Retailer data exploration started
+2026-12-25 19:27:33,630 - INFO - Cleaning retailer dataset.
+2026-12-25 19:27:33,638 - INFO - Validating retailer dataset
+2026-12-25 19:32:17,402 - INFO - Extraction of retailer data started
+2026-12-25 19:32:17,407 - INFO - Extraction completed
+2026-12-25 19:32:17,415 - INFO - Retailer data exploration started
+2026-12-25 19:32:17,453 - INFO - Cleaning retailer dataset.
+2026-12-25 19:32:17,462 - INFO - Validating retailer dataset
+2026-12-25 19:32:52,443 - INFO - Extraction of retailer data started
+2026-12-25 19:32:52,445 - INFO - Extraction completed
+2026-12-25 19:32:52,446 - INFO - Retailer data exploration started
+2026-12-25 19:32:52,465 - INFO - Cleaning retailer dataset.
+2026-12-25 19:32:52,475 - INFO - Validating retailer dataset
+2026-12-25 20:48:31,003 - INFO - Extraction of retailer data started
+2026-12-25 20:48:31,013 - INFO - Extraction completed
+2026-12-25 20:48:31,013 - INFO - Retailer data exploration started
+2026-12-25 20:48:31,058 - INFO - Cleaning retailer dataset.
+2026-12-25 20:48:31,072 - INFO - Validating retailer dataset
+2026-12-25 21:07:08,897 - INFO - Extraction of retailer data started
+2026-12-25 21:07:08,899 - INFO - Extraction completed
+2026-12-25 21:07:08,900 - INFO - Retailer data exploration started
+2026-12-25 21:07:08,939 - INFO - Cleaning retailer dataset.
+2026-12-25 21:07:08,954 - INFO - Validating retailer dataset
+2026-12-25 21:07:44,880 - INFO - Extraction of retailer data started
+2026-12-25 21:07:44,885 - INFO - Extraction completed
+2026-12-25 21:07:44,885 - INFO - Retailer data exploration started
+2026-12-25 21:07:44,926 - INFO - Cleaning retailer dataset.
+2026-12-25 21:07:44,948 - INFO - Validating retailer dataset
+2026-12-25 21:08:12,218 - INFO - Extraction of retailer data started
+2026-12-25 21:08:12,222 - INFO - Extraction completed
+2026-12-25 21:08:12,223 - INFO - Retailer data exploration started
+2026-12-25 21:08:12,274 - INFO - Cleaning retailer dataset.
+2026-12-25 21:08:12,292 - INFO - Validating retailer dataset
+2026-12-25 21:08:26,814 - INFO - Extraction of retailer data started
+2026-12-25 21:08:26,819 - INFO - Extraction completed
+2026-12-25 21:08:26,819 - INFO - Retailer data exploration started
+2026-12-25 21:08:26,865 - INFO - Cleaning retailer dataset.
+2026-12-25 21:09:04,869 - INFO - Extraction of retailer data started
+2026-12-25 21:09:04,874 - INFO - Extraction completed
+2026-12-25 21:09:04,875 - INFO - Retailer data exploration started
+2026-12-25 21:09:04,912 - INFO - Cleaning retailer dataset.
+2026-12-25 21:09:04,930 - INFO - Validating retailer dataset
+2026-12-25 21:14:43,381 - INFO - Extraction of retailer data started
+2026-12-25 21:14:43,384 - INFO - Extraction completed
+2026-12-25 21:14:43,384 - INFO - Retailer data exploration started
+2026-12-25 21:15:49,366 - INFO - Extraction of retailer data started
+2026-12-25 21:15:49,370 - INFO - Extraction completed
+2026-12-25 21:15:49,370 - INFO - Retailer data exploration started
+2026-12-25 21:16:33,587 - INFO - Extraction of retailer data started
+2026-12-25 21:16:33,590 - INFO - Extraction completed
+2026-12-25 21:16:33,591 - INFO - Retailer data exploration started
+2026-12-25 21:17:01,447 - INFO - Extraction of retailer data started
+2026-12-25 21:17:01,450 - INFO - Extraction completed
+2026-12-25 21:17:01,451 - INFO - Retailer data exploration started
+2026-12-25 21:17:01,492 - INFO - Cleaning retailer dataset.
+2026-12-25 21:17:01,508 - INFO - Validating retailer dataset
+2026-12-25 21:17:37,438 - INFO - Extraction of retailer data started
+2026-12-25 21:17:37,442 - INFO - Extraction completed
+2026-12-25 21:17:37,442 - INFO - Retailer data exploration started
+2026-12-25 21:17:37,481 - INFO - Cleaning retailer dataset.
+2026-12-25 21:17:37,494 - INFO - Validating retailer dataset
+2026-12-25 21:20:53,110 - INFO - Extraction of retailer data started
+2026-12-25 21:20:53,113 - INFO - Extraction completed
+2026-12-25 21:20:53,114 - INFO - Retailer data exploration started
+2026-12-25 21:20:53,157 - INFO - Cleaning retailer dataset.
+2026-12-25 21:20:53,167 - INFO - Validating retailer dataset
+2026-12-25 21:21:07,043 - INFO - Extraction of retailer data started
+2026-12-25 21:21:07,048 - INFO - Extraction completed
+2026-12-25 21:21:07,048 - INFO - Retailer data exploration started
+2026-12-25 21:21:07,085 - INFO - Cleaning retailer dataset.
+2026-12-25 21:21:07,102 - INFO - Validating retailer dataset
+2026-12-25 21:26:39,322 - INFO - Extraction of retailer data started
+2026-12-25 21:26:39,325 - INFO - Extraction completed
+2026-12-25 21:26:39,325 - INFO - Retailer data exploration started
+2026-12-25 21:26:39,380 - INFO - Cleaning retailer dataset.
+2026-12-25 21:26:39,399 - INFO - Validating retailer dataset
+2026-12-25 21:29:09,981 - INFO - Extraction of retailer data started
+2026-12-25 21:29:09,985 - INFO - Extraction completed
+2026-12-25 21:29:09,986 - INFO - Retailer data exploration started
+2026-12-25 21:29:10,028 - INFO - Cleaning retailer dataset.
+2026-12-25 21:29:10,048 - INFO - Validating retailer dataset
+2026-12-25 21:29:39,594 - INFO - Extraction of retailer data started
+2026-12-25 21:29:39,599 - INFO - Extraction completed
+2026-12-25 21:29:39,599 - INFO - Retailer data exploration started
+2026-12-25 21:29:39,638 - INFO - Cleaning retailer dataset.
+2026-12-25 21:29:39,655 - INFO - Validating retailer dataset
+2026-12-26 13:02:33,309 - INFO - Extraction of retailer data started
+2026-12-26 13:02:33,321 - INFO - Extraction completed
+2026-12-26 13:02:33,321 - INFO - Retailer data exploration started
+2026-12-26 13:02:33,371 - INFO - Cleaning retailer dataset.
+2026-12-26 13:02:33,386 - INFO - Validating retailer dataset
+2026-12-26 13:03:20,013 - INFO - Extraction of retailer data started
+2026-12-26 13:03:20,018 - INFO - Extraction completed
+2026-12-26 13:03:20,018 - INFO - Retailer data exploration started
+2026-12-26 13:03:20,058 - INFO - Cleaning retailer dataset.
+2026-12-26 13:03:20,075 - INFO - Validating retailer dataset
+2026-12-26 13:03:39,969 - INFO - Extraction of retailer data started
+2026-12-26 13:03:39,974 - INFO - Extraction completed
+2026-12-26 13:03:39,974 - INFO - Retailer data exploration started
+2026-12-26 13:03:40,064 - INFO - Cleaning retailer dataset.
+2026-12-26 13:03:40,086 - INFO - Validating retailer dataset
+2026-12-26 13:04:26,952 - INFO - Extraction of retailer data started
+2026-12-26 13:04:26,955 - INFO - Extraction completed
+2026-12-26 13:04:26,956 - INFO - Retailer data exploration started
+2026-12-26 13:04:27,003 - INFO - Cleaning retailer dataset.
+2026-12-26 13:04:27,022 - INFO - Validating retailer dataset
+2026-12-26 13:04:59,991 - INFO - Extraction of retailer data started
+2026-12-26 13:04:59,995 - INFO - Extraction completed
+2026-12-26 13:04:59,995 - INFO - Retailer data exploration started
+2026-12-26 13:05:00,162 - INFO - Cleaning retailer dataset.
+2026-12-26 13:05:00,191 - INFO - Validating retailer dataset
+2026-12-26 13:06:49,955 - INFO - Extraction of retailer data started
+2026-12-26 13:06:49,959 - INFO - Extraction completed
+2026-12-26 13:06:49,959 - INFO - Retailer data exploration started
+2026-12-26 13:06:49,998 - INFO - Cleaning retailer dataset.
+2026-12-26 13:06:50,016 - INFO - Validating retailer dataset
+2026-12-26 13:07:27,662 - INFO - Extraction of retailer data started
+2026-12-26 13:07:27,666 - INFO - Extraction completed
+2026-12-26 13:07:27,666 - INFO - Retailer data exploration started
+2026-12-26 13:07:27,720 - INFO - Cleaning retailer dataset.
+2026-12-26 13:07:27,733 - INFO - Validating retailer dataset
+2026-12-26 13:08:10,810 - INFO - Extraction of retailer data started
+2026-12-26 13:08:10,814 - INFO - Extraction completed
+2026-12-26 13:08:10,815 - INFO - Retailer data exploration started
+2026-12-26 13:08:10,859 - INFO - Cleaning retailer dataset.
+2026-12-26 13:08:10,878 - INFO - Validating retailer dataset
+2026-12-26 13:14:00,933 - INFO - Extraction of retailer data started
+2026-12-26 13:14:00,938 - INFO - Extraction completed
+2026-12-26 13:14:00,938 - INFO - Retailer data exploration started
+2026-12-26 13:14:00,989 - INFO - Cleaning retailer dataset.
+2026-12-26 13:14:01,001 - INFO - Validating retailer dataset
+2026-12-26 13:14:23,211 - INFO - Extraction of retailer data started
+2026-12-26 13:14:23,214 - INFO - Extraction completed
+2026-12-26 13:14:23,215 - INFO - Retailer data exploration started
+2026-12-26 13:14:23,254 - INFO - Cleaning retailer dataset.
+2026-12-26 13:14:23,269 - INFO - Validating retailer dataset
+2026-12-26 13:16:02,999 - INFO - Extraction of retailer data started
+2026-12-26 13:16:03,002 - INFO - Extraction completed
+2026-12-26 13:16:03,002 - INFO - Retailer data exploration started
+2026-12-26 13:16:03,053 - INFO - Cleaning retailer dataset.
+2026-12-26 13:16:03,072 - INFO - Validating retailer dataset
+2026-12-26 13:38:20,724 - INFO - Extraction of retailer data started
+2026-12-26 13:38:20,728 - INFO - Extraction completed
+2026-12-26 13:38:20,732 - INFO - Retailer data exploration started
+2026-12-26 13:38:20,788 - INFO - Cleaning retailer dataset.
+2026-12-26 13:38:20,800 - INFO - Validating retailer dataset
+2026-12-26 13:38:20,812 - INFO - Data loading ....
+2026-12-26 13:38:21,145 - INFO - Load Successfully ......
+2026-12-26 13:43:39,963 - INFO - Extraction of retailer data started
+2026-12-26 13:43:39,966 - INFO - Extraction completed
+2026-12-26 13:43:39,966 - INFO - Retailer data exploration started
+2026-12-26 13:43:40,013 - INFO - Cleaning retailer dataset.
+2026-12-26 13:43:40,031 - INFO - Validating retailer dataset
+2026-12-26 13:43:40,044 - INFO - Data loading ....
+2026-12-26 13:43:40,244 - INFO - Load Successfully ......
+2026-12-26 13:46:37,401 - INFO - Extraction of retailer data started
+2026-12-26 13:46:37,405 - INFO - Extraction completed
+2026-12-26 13:46:37,405 - INFO - Retailer data exploration started
+2026-12-26 13:46:37,446 - INFO - Cleaning retailer dataset.
+2026-12-26 13:46:37,460 - INFO - Validating retailer dataset
+2026-12-26 13:46:37,524 - INFO - Retailer cleaned data file genrated
+2026-12-26 13:54:34,252 - INFO - Extraction of retailer data started
+2026-12-26 13:54:34,259 - INFO - Extraction completed
+2026-12-26 13:54:34,259 - INFO - Retailer data exploration started
+2026-12-26 13:54:34,362 - INFO - Cleaning retailer dataset.
+2026-12-26 13:54:34,393 - INFO - Validating retailer dataset
+2026-12-26 13:55:25,079 - INFO - Extraction of retailer data started
+2026-12-26 13:55:25,083 - INFO - Extraction completed
+2026-12-26 13:55:25,083 - INFO - Retailer data exploration started
+2026-12-26 13:55:25,144 - INFO - Cleaning retailer dataset.
+2026-12-26 13:55:25,158 - INFO - Validating retailer dataset
+2026-12-26 13:59:36,597 - INFO - Extraction of retailer data started
+2026-12-26 13:59:36,601 - INFO - Extraction completed
+2026-12-26 13:59:36,601 - INFO - Retailer data exploration started
+2026-12-26 13:59:36,654 - INFO - Cleaning retailer dataset.
+2026-12-26 13:59:36,667 - INFO - Validating retailer dataset
+2026-12-26 13:59:59,058 - INFO - Extraction of retailer data started
+2026-12-26 13:59:59,062 - INFO - Extraction completed
+2026-12-26 13:59:59,063 - INFO - Retailer data exploration started
+2026-12-26 13:59:59,098 - INFO - Cleaning retailer dataset.
+2026-12-26 13:59:59,114 - INFO - Validating retailer dataset
+2026-12-26 13:59:59,150 - INFO - Data loading ....
+2026-12-26 13:59:59,386 - INFO - Load Successfully ......
+2026-12-26 14:02:23,611 - INFO - Extraction of retailer data started
+2026-12-26 14:02:23,616 - INFO - Extraction completed
+2026-12-26 14:02:23,616 - INFO - Retailer data exploration started
+2026-12-26 14:02:23,663 - INFO - Cleaning retailer dataset.
+2026-12-26 14:15:39,430 - INFO - Extraction of retailer data started
+2026-12-26 14:15:39,434 - INFO - Extraction completed
+2026-12-26 14:15:39,434 - INFO - Retailer data exploration started
+2026-12-26 14:15:39,478 - INFO - Cleaning retailer dataset.
+2026-12-26 14:15:39,496 - INFO - Validating retailer dataset
+2026-12-26 14:15:39,523 - INFO - Transform data .....
+2026-12-26 14:16:23,323 - INFO - Extraction of retailer data started
+2026-12-26 14:16:23,328 - INFO - Extraction completed
+2026-12-26 14:16:23,328 - INFO - Retailer data exploration started
+2026-12-26 14:16:23,375 - INFO - Cleaning retailer dataset.
+2026-12-26 14:16:23,391 - INFO - Validating retailer dataset
+2026-12-26 14:16:57,302 - INFO - Extraction of retailer data started
+2026-12-26 14:16:57,307 - INFO - Extraction completed
+2026-12-26 14:16:57,308 - INFO - Retailer data exploration started
+2026-12-26 14:16:57,370 - INFO - Cleaning retailer dataset.
+2026-12-26 14:16:57,400 - INFO - Validating retailer dataset
+2026-12-26 14:17:39,511 - INFO - Extraction of retailer data started
+2026-12-26 14:17:39,515 - INFO - Extraction completed
+2026-12-26 14:17:39,515 - INFO - Retailer data exploration started
+2026-12-26 14:17:39,563 - INFO - Cleaning retailer dataset.
+2026-12-26 14:17:39,587 - INFO - Validating retailer dataset
+2026-12-26 14:18:40,106 - INFO - Extraction of retailer data started
+2026-12-26 14:18:40,114 - INFO - Extraction completed
+2026-12-26 14:18:40,114 - INFO - Retailer data exploration started
+2026-12-26 14:18:40,185 - INFO - Cleaning retailer dataset.
+2026-12-26 14:18:40,215 - INFO - Validating retailer dataset
+2026-12-26 14:19:05,319 - INFO - Extraction of retailer data started
+2026-12-26 14:19:05,324 - INFO - Extraction completed
+2026-12-26 14:19:05,325 - INFO - Retailer data exploration started
+2026-12-26 14:19:05,367 - INFO - Cleaning retailer dataset.
+2026-12-26 14:19:05,385 - INFO - Validating retailer dataset
+2026-12-26 14:19:05,398 - INFO - Transform data .....
+2026-12-26 14:19:25,397 - INFO - Extraction of retailer data started
+2026-12-26 14:19:25,401 - INFO - Extraction completed
+2026-12-26 14:19:25,402 - INFO - Retailer data exploration started
+2026-12-26 14:19:25,452 - INFO - Cleaning retailer dataset.
+2026-12-26 14:19:25,475 - INFO - Validating retailer dataset
+2026-12-26 14:19:25,497 - INFO - Transform data .....
+2026-12-26 14:19:25,501 - INFO - Data loading ....
+2026-12-26 14:19:25,703 - INFO - Load Successfully ......
+2026-12-26 14:20:24,027 - INFO - Extraction of retailer data started
+2026-12-26 14:20:24,032 - INFO - Extraction completed
+2026-12-26 14:20:24,033 - INFO - Retailer data exploration started
+2026-12-26 14:20:24,082 - INFO - Cleaning retailer dataset.
+2026-12-26 14:20:24,108 - INFO - Validating retailer dataset
+2026-12-26 14:20:24,132 - INFO - Transform data .....
+2026-12-26 14:20:24,134 - INFO - Data loading ....
+2026-12-26 14:20:24,305 - INFO - Load Successfully ......
+2026-12-26 14:22:25,351 - INFO - Extraction of retailer data started
+2026-12-26 14:22:25,356 - INFO - Extraction completed
+2026-12-26 14:22:25,356 - INFO - Retailer data exploration started
+2026-12-26 14:22:25,398 - INFO - Cleaning retailer dataset.
+2026-12-26 14:22:25,416 - INFO - Validating retailer dataset
+2026-12-26 14:22:25,440 - INFO - Retailer cleaned data file genrated
+2026-12-26 14:23:59,743 - INFO - Extraction of retailer data started
+2026-12-26 14:23:59,747 - INFO - Extraction completed
+2026-12-26 14:23:59,747 - INFO - Retailer data exploration started
+2026-12-26 14:23:59,773 - INFO - Cleaning retailer dataset.
+2026-12-26 14:23:59,787 - INFO - Validating retailer dataset
+2026-12-26 14:23:59,810 - INFO - Retailer cleaned data file genrated
+2026-12-26 14:23:59,811 - INFO - Retailer rejected data file genrated
+2026-12-26 14:23:59,812 - INFO - Transform data .....
+2026-12-27 01:08:06,051 - INFO - Data Extraction started .....
+2026-12-27 01:08:06,064 - INFO - Data Extraction completed ......
+2026-12-27 01:09:32,692 - INFO - Data extraction started ....
+2026-12-27 01:09:32,736 - INFO - Data extraction completed ....
+2026-12-27 01:37:25,070 - INFO - Data extraction started ....
+2026-12-27 01:37:25,074 - INFO - Data extraction completed ....
+2026-12-27 01:38:54,456 - INFO - Data extraction started ....
+2026-12-27 01:38:54,459 - INFO - Data extraction completed ....
+2026-12-27 01:38:54,459 - INFO - Exploration of data started ....
+2026-12-27 01:39:26,037 - INFO - Data extraction started ....
+2026-12-27 01:39:26,044 - INFO - Data extraction completed ....
+2026-12-27 01:39:26,045 - INFO - Exploration of data started ....
+2026-12-27 01:39:45,252 - INFO - Data extraction started ....
+2026-12-27 01:39:45,256 - INFO - Data extraction completed ....
+2026-12-27 01:39:45,256 - INFO - Exploration of data started ....
+2026-12-27 01:39:45,362 - INFO - Exploration file loaded ....
+2026-12-27 01:43:40,169 - INFO - Data extraction started ....
+2026-12-27 01:43:40,173 - INFO - Data extraction completed ....
+2026-12-27 01:43:40,173 - INFO - Exploration of data started ....
+2026-12-27 21:08:29,992 - INFO - Data extraction started ....
+2026-12-27 21:08:30,003 - INFO - Data extraction completed ....
+2026-12-27 21:08:30,004 - INFO - Cleaning of inventory data ....
+2026-12-27 21:11:01,920 - INFO - Data extraction started ....
+2026-12-27 21:11:01,922 - INFO - Data extraction completed ....
+2026-12-27 21:11:01,922 - INFO - Cleaning of inventory data ....
+2026-12-27 21:11:50,488 - INFO - Data extraction started ....
+2026-12-27 21:11:50,492 - INFO - Data extraction completed ....
+2026-12-27 21:11:50,492 - INFO - Cleaning of inventory data ....
+2026-12-27 21:12:10,552 - INFO - Data extraction started ....
+2026-12-27 21:12:10,555 - INFO - Data extraction completed ....
+2026-12-27 21:12:10,556 - INFO - Cleaning of inventory data ....
+2026-12-27 21:13:24,450 - INFO - Data Extraction started .....
+2026-12-27 21:13:24,454 - INFO - Data Extraction completed ......
+2026-12-27 21:13:24,454 - INFO - Cleaning of inventory data ....
+2026-12-27 21:16:05,728 - INFO - Data Extraction started .....
+2026-12-27 21:16:05,731 - INFO - Data Extraction completed ......
+2026-12-27 21:16:05,731 - INFO - Cleaning of inventory data ....
+2026-12-27 21:51:20,912 - INFO - Data Extraction started .....
+2026-12-27 21:51:20,925 - INFO - Data Extraction completed ......
+2026-12-27 21:51:20,925 - INFO - Cleaning of inventory data ....
+2026-12-27 21:51:20,937 - INFO - Validate inventory dataset
+2026-12-27 21:51:53,668 - INFO - Data Extraction started .....
+2026-12-27 21:51:53,670 - INFO - Data Extraction completed ......
+2026-12-27 21:51:53,671 - INFO - Cleaning of inventory data ....
+2026-12-27 21:51:53,678 - INFO - Validate inventory dataset
+2026-12-27 21:56:22,164 - INFO - Data Extraction started .....
+2026-12-27 21:56:22,167 - INFO - Data Extraction completed ......
+2026-12-27 21:56:22,167 - INFO - Cleaning of inventory data ....
+2026-12-27 21:56:22,188 - INFO - Validate inventory dataset
+2026-12-27 21:56:59,557 - INFO - Data Extraction started .....
+2026-12-27 21:56:59,560 - INFO - Data Extraction completed ......
+2026-12-27 21:56:59,561 - INFO - Cleaning of inventory data ....
+2026-12-27 21:56:59,574 - INFO - Validate inventory dataset
+2026-12-27 21:59:43,607 - INFO - Data Extraction started .....
+2026-12-27 21:59:43,609 - INFO - Data Extraction completed ......
+2026-12-27 21:59:43,609 - INFO - Cleaning of inventory data ....
+2026-12-27 21:59:43,616 - INFO - Validate inventory dataset
+2026-12-27 22:00:27,432 - INFO - Data Extraction started .....
+2026-12-27 22:00:27,440 - INFO - Data Extraction completed ......
+2026-12-27 22:00:27,440 - INFO - Cleaning of inventory data ....
+2026-12-27 22:00:27,450 - INFO - Validate inventory dataset
+2026-12-27 22:04:44,138 - INFO - Data Extraction started .....
+2026-12-27 22:04:44,141 - INFO - Data Extraction completed ......
+2026-12-27 22:04:44,141 - INFO - Cleaning of inventory data ....
+2026-12-27 22:04:44,154 - INFO - Validate inventory dataset
+2026-12-27 22:13:41,037 - INFO - Data Extraction started .....
+2026-12-27 22:13:41,040 - INFO - Data Extraction completed ......
+2026-12-27 22:13:41,040 - INFO - Cleaning of inventory data ....
+2026-12-27 22:13:41,051 - INFO - Validate inventory dataset
+2026-12-27 22:16:12,320 - INFO - Data Extraction started .....
+2026-12-27 22:16:12,322 - INFO - Data Extraction completed ......
+2026-12-27 22:16:12,322 - INFO - Cleaning of inventory data ....
+2026-12-27 22:16:12,330 - INFO - Validate inventory dataset
+2026-12-27 22:17:09,877 - INFO - Data Extraction started .....
+2026-12-27 22:17:09,879 - INFO - Data Extraction completed ......
+2026-12-27 22:17:09,879 - INFO - Cleaning of inventory data ....
+2026-12-27 22:17:09,886 - INFO - Validate inventory dataset
+2026-12-27 22:17:11,225 - INFO - Data Extraction started .....
+2026-12-27 22:17:11,228 - INFO - Data Extraction completed ......
+2026-12-27 22:17:11,229 - INFO - Cleaning of inventory data ....
+2026-12-27 22:17:11,236 - INFO - Validate inventory dataset
+2026-12-27 22:17:35,494 - INFO - Data Extraction started .....
+2026-12-27 22:17:35,496 - INFO - Data Extraction completed ......
+2026-12-27 22:17:35,496 - INFO - Cleaning of inventory data ....
+2026-12-27 22:17:35,504 - INFO - Validate inventory dataset
+2026-12-27 22:22:40,712 - INFO - Data Extraction started .....
+2026-12-27 22:22:40,714 - INFO - Data Extraction completed ......
+2026-12-27 22:22:40,714 - INFO - Cleaning of inventory data ....
+2026-12-27 22:22:40,721 - INFO - Validate inventory dataset
+2026-12-27 22:23:40,800 - INFO - Data Extraction started .....
+2026-12-27 22:23:40,804 - INFO - Data Extraction completed ......
+2026-12-27 22:23:40,804 - INFO - Cleaning of inventory data ....
+2026-12-27 22:23:40,817 - INFO - Validate inventory dataset
+2026-12-27 22:25:44,824 - INFO - Data Extraction started .....
+2026-12-27 22:25:44,826 - INFO - Data Extraction completed ......
+2026-12-27 22:25:44,826 - INFO - Cleaning of inventory data ....
+2026-12-27 22:25:44,836 - INFO - Validate inventory dataset
+2026-12-27 22:26:02,735 - INFO - Data Extraction started .....
+2026-12-27 22:26:02,737 - INFO - Data Extraction completed ......
+2026-12-27 22:26:02,737 - INFO - Cleaning of inventory data ....
+2026-12-27 22:26:02,748 - INFO - Validate inventory dataset
+2026-12-27 22:40:06,982 - INFO - Data Extraction started .....
+2026-12-27 22:40:06,984 - INFO - Data Extraction completed ......
+2026-12-27 22:40:06,984 - INFO - Cleaning of inventory data ....
+2026-12-27 22:40:06,993 - INFO - Validate inventory dataset
+2026-12-27 22:40:40,066 - INFO - Data Extraction started .....
+2026-12-27 22:40:40,069 - INFO - Data Extraction completed ......
+2026-12-27 22:40:40,069 - INFO - Cleaning of inventory data ....
+2026-12-27 22:40:40,080 - INFO - Validate inventory dataset
+2026-12-27 22:42:36,569 - INFO - Data Extraction started .....
+2026-12-27 22:42:36,572 - INFO - Data Extraction completed ......
+2026-12-27 22:42:36,572 - INFO - Cleaning of inventory data ....
+2026-12-27 22:42:36,580 - INFO - Validate inventory dataset
+2026-12-28 00:08:14,841 - INFO - Data Extraction started .....
+2026-12-28 00:08:14,849 - INFO - Data Extraction completed ......
+2026-12-28 00:08:14,849 - INFO - Cleaning of inventory data ....
+2026-12-28 00:08:14,872 - INFO - Validate inventory dataset
+2026-12-28 00:08:14,887 - INFO - Transformation of inventory data started ....
+2026-12-28 00:11:27,065 - INFO - Data Extraction started .....
+2026-12-28 00:11:27,069 - INFO - Data Extraction completed ......
+2026-12-28 00:11:27,070 - INFO - Cleaning of inventory data ....
+2026-12-28 00:11:27,088 - INFO - Validate inventory dataset
+2026-12-28 00:11:27,111 - INFO - Transformation of inventory data started ....
+2026-12-28 00:12:43,303 - INFO - Data Extraction started .....
+2026-12-28 00:12:43,309 - INFO - Data Extraction completed ......
+2026-12-28 00:12:43,310 - INFO - Cleaning of inventory data ....
+2026-12-28 00:12:43,336 - INFO - Validate inventory dataset
+2026-12-28 00:12:43,374 - INFO - Transformation of inventory data started ....
+2026-12-28 00:14:05,386 - INFO - Data Extraction started .....
+2026-12-28 00:14:05,393 - INFO - Data Extraction completed ......
+2026-12-28 00:14:05,393 - INFO - Cleaning of inventory data ....
+2026-12-28 00:14:05,411 - INFO - Validate inventory dataset
+2026-12-28 00:14:05,430 - INFO - Transformation of inventory data started ....
+2026-12-28 00:15:33,967 - INFO - Data Extraction started .....
+2026-12-28 00:15:33,973 - INFO - Data Extraction completed ......
+2026-12-28 00:15:33,979 - INFO - Cleaning of inventory data ....
+2026-12-28 00:15:34,021 - INFO - Validate inventory dataset
+2026-12-28 00:15:34,055 - INFO - Transformation of inventory data started ....
+2026-12-28 00:16:45,670 - INFO - Data Extraction started .....
+2026-12-28 00:16:45,677 - INFO - Data Extraction completed ......
+2026-12-28 00:16:45,678 - INFO - Cleaning of inventory data ....
+2026-12-28 00:16:45,712 - INFO - Validate inventory dataset
+2026-12-28 00:16:45,743 - INFO - Transformation of inventory data started ....
+2026-12-28 00:17:34,765 - INFO - Data Extraction started .....
+2026-12-28 00:17:34,768 - INFO - Data Extraction completed ......
+2026-12-28 00:17:34,768 - INFO - Cleaning of inventory data ....
+2026-12-28 00:17:34,784 - INFO - Validate inventory dataset
+2026-12-28 00:17:34,804 - INFO - Transformation of inventory data started ....
+2026-12-28 00:18:52,327 - INFO - Data Extraction started .....
+2026-12-28 00:18:52,332 - INFO - Data Extraction completed ......
+2026-12-28 00:18:52,332 - INFO - Cleaning of inventory data ....
+2026-12-28 00:18:52,346 - INFO - Validate inventory dataset
+2026-12-28 00:18:52,371 - INFO - Transformation of inventory data started ....
+2026-12-28 00:19:35,108 - INFO - Data Extraction started .....
+2026-12-28 00:19:35,111 - INFO - Data Extraction completed ......
+2026-12-28 00:19:35,111 - INFO - Cleaning of inventory data ....
+2026-12-28 00:19:35,124 - INFO - Validate inventory dataset
+2026-12-28 00:19:35,143 - INFO - Transformation of inventory data started ....
+2026-12-28 00:20:27,702 - INFO - Data Extraction started .....
+2026-12-28 00:20:27,714 - INFO - Data Extraction completed ......
+2026-12-28 00:20:27,721 - INFO - Cleaning of inventory data ....
+2026-12-28 00:20:27,749 - INFO - Validate inventory dataset
+2026-12-28 00:20:27,777 - INFO - Transformation of inventory data started ....
+2026-12-28 00:21:51,669 - INFO - Data Extraction started .....
+2026-12-28 00:21:51,675 - INFO - Data Extraction completed ......
+2026-12-28 00:21:51,675 - INFO - Cleaning of inventory data ....
+2026-12-28 00:21:51,696 - INFO - Validate inventory dataset
+2026-12-28 00:21:51,717 - INFO - Transformation of inventory data started ....
+2026-12-28 00:22:08,836 - INFO - Data Extraction started .....
+2026-12-28 00:22:08,844 - INFO - Data Extraction completed ......
+2026-12-28 00:22:08,844 - INFO - Cleaning of inventory data ....
+2026-12-28 00:22:08,875 - INFO - Validate inventory dataset
+2026-12-28 00:22:08,911 - INFO - Transformation of inventory data started ....
+2026-12-28 00:23:49,090 - INFO - Data Extraction started .....
+2026-12-28 00:23:49,094 - INFO - Data Extraction completed ......
+2026-12-28 00:23:49,095 - INFO - Cleaning of inventory data ....
+2026-12-28 00:23:49,119 - INFO - Validate inventory dataset
+2026-12-28 00:23:49,149 - INFO - Transformation of inventory data started ....
+2026-12-28 00:25:32,953 - INFO - Data Extraction started .....
+2026-12-28 00:25:32,956 - INFO - Data Extraction completed ......
+2026-12-28 00:25:32,956 - INFO - Cleaning of inventory data ....
+2026-12-28 00:25:32,970 - INFO - Validate inventory dataset
+2026-12-28 00:25:32,994 - INFO - Transformation of inventory data started ....
+2026-12-28 00:30:11,799 - INFO - Data Extraction started .....
+2026-12-28 00:30:11,803 - INFO - Data Extraction completed ......
+2026-12-28 00:30:11,804 - INFO - Cleaning of inventory data ....
+2026-12-28 00:30:11,828 - INFO - Validate inventory dataset
+2026-12-28 00:30:11,850 - INFO - Transformation of inventory data started ....
+2026-12-28 00:30:28,282 - INFO - Data Extraction started .....
+2026-12-28 00:30:28,287 - INFO - Data Extraction completed ......
+2026-12-28 00:30:28,288 - INFO - Cleaning of inventory data ....
+2026-12-28 00:30:28,310 - INFO - Validate inventory dataset
+2026-12-28 00:30:28,334 - INFO - Transformation of inventory data started ....
+2026-12-28 00:35:42,685 - INFO - Data Extraction started .....
+2026-12-28 00:35:42,690 - INFO - Data Extraction completed ......
+2026-12-28 00:35:42,690 - INFO - Cleaning of inventory data ....
+2026-12-28 00:35:42,702 - INFO - Validate inventory dataset
+2026-12-28 00:35:42,725 - INFO - Transformation of inventory data started ....
+2026-12-28 00:36:38,223 - INFO - Data Extraction started .....
+2026-12-28 00:36:38,227 - INFO - Data Extraction completed ......
+2026-12-28 00:36:38,228 - INFO - Cleaning of inventory data ....
+2026-12-28 00:36:38,241 - INFO - Validate inventory dataset
+2026-12-28 00:36:38,257 - INFO - Transformation of inventory data started ....
+2026-12-28 00:37:35,830 - INFO - Data Extraction started .....
+2026-12-28 00:37:35,833 - INFO - Data Extraction completed ......
+2026-12-28 00:37:35,833 - INFO - Cleaning of inventory data ....
+2026-12-28 00:37:35,843 - INFO - Validate inventory dataset
+2026-12-28 00:37:35,862 - INFO - Transformation of inventory data started ....
+2026-12-28 00:39:45,881 - INFO - Data Extraction started .....
+2026-12-28 00:39:45,885 - INFO - Data Extraction completed ......
+2026-12-28 00:39:45,885 - INFO - Cleaning of inventory data ....
+2026-12-28 00:39:45,900 - INFO - Validate inventory dataset
+2026-12-28 00:39:45,923 - INFO - Transformation of inventory data started ....
+2026-12-28 00:40:29,643 - INFO - Data Extraction started .....
+2026-12-28 00:40:29,647 - INFO - Data Extraction completed ......
+2026-12-28 00:40:29,647 - INFO - Cleaning of inventory data ....
+2026-12-28 00:40:29,663 - INFO - Validate inventory dataset
+2026-12-28 00:40:29,682 - INFO - Transformation of inventory data started ....
+2026-12-28 00:54:46,939 - INFO - Data Extraction started .....
+2026-12-28 00:54:46,941 - INFO - Data Extraction completed ......
+2026-12-28 00:54:46,942 - INFO - Cleaning of inventory data ....
+2026-12-28 00:54:46,951 - INFO - Validate inventory dataset
+2026-12-28 00:54:46,971 - INFO - Transformation of inventory data started ....
+2026-12-28 01:01:55,182 - INFO - Data Extraction started .....
+2026-12-28 01:01:55,187 - INFO - Data Extraction completed ......
+2026-12-28 01:01:55,187 - INFO - Cleaning of inventory data ....
+2026-12-28 01:01:55,205 - INFO - Validate inventory dataset
+2026-12-28 01:01:55,232 - INFO - Transformation of inventory data started ....
+2026-12-28 01:01:55,249 - INFO - Inventory cleaned data file genrated
+2026-12-28 01:02:57,662 - INFO - Data Extraction started .....
+2026-12-28 01:02:57,667 - INFO - Data Extraction completed ......
+2026-12-28 01:02:57,667 - INFO - Cleaning of inventory data ....
+2026-12-28 01:02:57,682 - INFO - Validate inventory dataset
+2026-12-28 01:02:57,704 - INFO - Transformation of inventory data started ....
+2026-12-28 01:02:57,717 - INFO - Inventory cleaned data file genrated
+2026-12-28 01:04:54,920 - INFO - Data Extraction started .....
+2026-12-28 01:04:54,923 - INFO - Data Extraction completed ......
+2026-12-28 01:04:54,923 - INFO - Cleaning of inventory data ....
+2026-12-28 01:04:54,939 - INFO - Validate inventory dataset
+2026-12-28 01:04:54,960 - INFO - Transformation of inventory data started ....
+2026-12-28 01:04:54,975 - INFO - Inventory cleaned data file genrated

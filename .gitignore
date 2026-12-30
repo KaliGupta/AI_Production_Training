@@ -1,0 +1,5 @@
+.env
+.v**v/
+venv/
+__pycache__/
+.ipynb_chec**oints/
